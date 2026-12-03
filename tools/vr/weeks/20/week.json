@@ -4,10 +4,10 @@
  "lesson": "4.08.04",
  "lessonA": "4.08.03",
  "lessonTitle": "Challenges During Reconstruction",
- "title": "A Schoolhouse for All",
- "emoji": "🏫",
+ "title": "The Reconstruction Scale",
+ "emoji": "⚖️",
  "pattern": "A",
- "canvasName": "4.08.04 VR · A Schoolhouse for All",
+ "canvasName": "4.08.04 VR · The Reconstruction Scale",
  "details": [
   "📅 Q3 · Unit 8 · Statehood, Civil War, and Reconstruction",
   "📖 Week 20 · goes with Lesson 4.08.04",
@@ -24,7 +24,7 @@
  "stamp": "Desk Day · FILED",
  "hook": {
   "look": "A <b>field file</b> is a job card. It tells a historian where to go and what to bring back.",
-  "head": "Field File 20 · A Schoolhouse for All",
+  "head": "Field File 20 · The Reconstruction Scale",
   "sub": "Florida History Team",
   "rows": [
    [
@@ -46,52 +46,70 @@
   "note": "After the war, Florida's 1868 constitution started public schools open to all children. Can you build one of those first schoolhouses for me?"
  },
  "opti": {
-  "brief": "She can't leave Canvas, so you build it. Make a Reconstruction schoolhouse. Then send her one photo.",
-  "desk": "No headset? Use my desk. Play the game, then write 2 sentences for your teacher."
+  "brief": "She can’t leave Canvas, so you build it. Make a Reconstruction scale in VR, then send her one photo.",
+  "desk": "No headset? Use my desk. Play the game and answer 3 questions. Then write for your teacher."
  },
  "vr": {
-  "h3": "Build a Schoolhouse for All",
-  "look": "<b>Reconstruction</b> (1865 to 1877) means building again after the Civil War. Florida opened public schools to all children, and many freed people went to school for the first time.",
+  "h3": "Build the Reconstruction Scale",
+  "look": "Reconstruction brought new rights. Some people fought to take them away. Your build weighs the gains against the backlash.",
   "groups": [
    {
-    "title": "What the schoolhouse needs",
+    "title": "The middle (1 piece)",
     "models": [
      {
-      "name": "Log Cabin - Wall",
-      "word": "Log Cabin",
-      "icon": "🪵",
-      "alt": "A log wall",
-      "count": 3,
-      "why": "Walls"
-     },
+      "name": "Optima Domi Scale",
+      "word": "Scale",
+      "icon": "⚖️",
+      "alt": "Optima Domi Scale",
+      "why": "Weighs rights on paper against life in real places"
+     }
+    ]
+   },
+   {
+    "title": "Gains (5 pieces)",
+    "models": [
      {
-      "name": "Log Cabin - Door",
-      "word": "Log Cabin",
-      "icon": "🚪",
-      "alt": "A wooden door",
-      "why": "The way in"
+      "name": "School Supplies: Textbook",
+      "word": "Textbook",
+      "icon": "📕",
+      "alt": "School Supplies: Textbook",
+      "why": "Public schools open to all children (1868)",
+      "count": 2
      },
      {
       "name": "Bench",
       "word": "Bench",
       "icon": "🪑",
-      "alt": "A wooden bench",
-      "count": 2,
-      "why": "Seats for students"
+      "alt": "Bench",
+      "why": "Freed people going to school for the first time",
+      "count": 2
      },
      {
-      "name": "School Supplies: Textbook",
-      "word": "Textbook",
-      "icon": "📘",
-      "alt": "A book",
-      "why": "A book to learn from"
+      "name": "Quill White",
+      "word": "Quill",
+      "icon": "🪶",
+      "alt": "Quill White",
+      "why": "Black Floridians holding office, like Josiah T. Walls"
+     }
+    ]
+   },
+   {
+    "title": "Backlash (3 pieces)",
+    "models": [
+     {
+      "name": "Barbed Wire",
+      "word": "Barbed Wire",
+      "icon": "🚧",
+      "alt": "Barbed Wire",
+      "why": "Black Codes and Jim Crow laws that fenced freedom in",
+      "count": 2
      },
      {
-      "name": "Lantern On",
-      "word": "Lantern",
-      "icon": "🏮",
-      "alt": "A lantern",
-      "why": "Light to read by"
+      "name": "Optima Domi Fire",
+      "word": "Fire",
+      "icon": "🔥",
+      "alt": "Optima Domi Fire",
+      "why": "Threats and violence that scared Black voters away"
      }
     ]
    }
@@ -105,32 +123,32 @@
    {
     "where": "🥽 In VR",
     "title": "Go in",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Farm Town</b> in <b>Filter environments</b>. Click <b>Farm Town (Micro)</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Farm Town</b> in <b>Filter environments</b>. Click <b>Farm Town (Micro)</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Build the schoolhouse",
-    "html": "<p>Put the 3 <b>log walls</b> and the <b>door</b> together. Put the 2 <b>benches</b> inside, in rows. Put the <b>book</b> on a bench and the <b>lantern</b> by the door.</p>"
+    "title": "Build the scale",
+    "html": "<p>Put the <b>scale</b> in the middle of an open space.</p><p>On one side, put the gains: 2 <b>textbooks</b>, 2 <b>benches</b> and the <b>quill</b>.</p><p>On the other side, put the backlash: 2 <b>barbed wire</b> models and the <b>fire</b>.</p>"
    },
    {
     "title": "Take your photo and send it",
-    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Take photo</b>.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your photo, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new photo.</div>"
+    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Take photo</b>.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your photo, then <b>Use this file</b> and <b>Submit to Canvas</b>.</p><div class=\"vr-how\">🔁 Want to fix it? Take a new photo and send it again.</div>"
    },
    {
     "where": "✅ After",
     "title": "Check and leave",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment. Not there? See <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
-   "html": "Make the room big enough for a whole class. These schools were open to all children."
+   "html": "Put the quill closest to the scale. Josiah T. Walls went to Congress in 1871."
   },
-  "full": "One photo that shows the walls, the door, both benches, the book and the lantern."
+  "full": "One photo that shows the scale and both sides (9 models)."
  },
  "studio": {
   "kicker": "Desk Day · no headset",
   "title": "Finish the Reconstruction Story",
-  "look": "Six sentences about Reconstruction. Each one is missing one word.",
+  "look": "Six sentences about Reconstruction in Florida. Each one is missing one word.",
   "do": "Read the sentence. Tap the word that fits the blank.",
   "game": {
    "type": "fill",
@@ -147,60 +165,59 @@
     "alt": "The first Black members of Congress, 1872"
    },
    "miss": "That word does not fit. Read the sentence again.",
-   "done": "The story is complete! New rights came on paper, and keeping them took courage.",
+   "done": "The story is complete! New rights came, and keeping them took courage.",
    "words": [
-    "13th",
-    "citizen",
-    "voting",
-    "Walls",
+    "schools",
     "Gibbs",
+    "Walls",
     "Codes",
-    "king",
-    "19th"
+    "intimidation",
+    "build",
+    "Revels",
+    "Rights"
    ],
    "sentences": [
     {
-     "text": "The ___ Amendment ended slavery in 1865.",
-     "answer": "13th",
-     "ok": "Yes! The 13th Amendment ended slavery."
+     "text": "Florida’s 1868 constitution created public ___ open to all children.",
+     "answer": "schools",
+     "ok": "Yes! Schools opened to every child."
     },
     {
-     "text": "The 14th Amendment made everyone born in the United States a ___.",
-     "answer": "citizen",
-     "ok": "Yes! Born here means a citizen."
-    },
-    {
-     "text": "The 15th Amendment said no one could be kept from ___ because of race.",
-     "answer": "voting",
-     "ok": "Yes! It gave Black men the right to vote."
-    },
-    {
-     "text": "In 1871, Josiah T. ___ became Florida's first Black member of Congress.",
-     "answer": "Walls",
-     "ok": "Yes! He had been born enslaved."
-    },
-    {
-     "text": "Jonathan ___ led Florida's schools and worked to open them to all children.",
+     "text": "Jonathan ___ served as Florida’s Secretary of State and led its schools.",
      "answer": "Gibbs",
-     "ok": "Yes! Jonathan Gibbs led the state's schools."
+     "ok": "Yes! He was a Black leader in state government."
     },
     {
-     "text": "Laws called Black ___ limited what freed people could do.",
+     "text": "Josiah T. ___ was born enslaved and later served in Congress.",
+     "answer": "Walls",
+     "ok": "Yes! He went to Congress in 1871."
+    },
+    {
+     "text": "Laws called Black ___ limited where and how freed people could work.",
      "answer": "Codes",
-     "ok": "Yes. Black Codes took freedoms away."
+     "ok": "Yes. Those laws took freedoms away."
+    },
+    {
+     "text": "Scaring people so they won’t vote is called voter ___.",
+     "answer": "intimidation",
+     "ok": "Yes. It targeted Black citizens."
+    },
+    {
+     "text": "To reconstruct means to ___ again.",
+     "answer": "build",
+     "ok": "Yes! The country had to build itself again."
     }
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
-     "lead": "What changed?",
-     "starter": "During Reconstruction, freed people could ..."
+     "lead": "What was one gain?",
+     "starter": "One gain of Reconstruction was ..."
     },
     {
-     "lead": "What was taken back?",
-     "starter": "After 1877, many rights were taken back when ..."
+     "lead": "What was one loss?",
+     "starter": "One gain that was taken away was ..."
     }
    ],
    "chips": [
@@ -214,6 +231,63 @@
     "1868"
    ]
   },
-  "full": "Your game is done, and your 2 sentences have 20 words or more."
- }
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w20a",
+    "q": "Who still could NOT vote, even after the 15th Amendment?",
+    "choices": [
+     "Women of any race",
+     "Black men",
+     "Men born in Florida",
+     "Soldiers who fought for the Union"
+    ],
+    "key": "Women of any race",
+    "hint": "The amendment gave the vote to Black men. Who was still left out?",
+    "sum": "Women of any race still could not vote.",
+    "src": "Women of any race could not vote yet."
+   },
+   {
+    "id": "w20b",
+    "q": "What did the Ku Klux Klan try to do during Reconstruction?",
+    "choices": [
+     "Stop Black people from voting or holding office",
+     "Help freed people find good jobs",
+     "Build public schools for all children",
+     "End the Civil War sooner"
+    ],
+    "key": "Stop Black people from voting or holding office",
+    "hint": "It was part of the backlash, not the gains.",
+    "sum": "The Klan used terror to stop Black people from voting or holding office.",
+    "src": "used terror to stop Black people from voting or holding office"
+   },
+   {
+    "id": "w20c",
+    "q": "What did formerly enslaved Floridians do for the first time during Reconstruction?",
+    "choices": [
+     "Voted, went to school, and held public office",
+     "Owned plantations across north Florida",
+     "Wrote the Adams-Onís Treaty",
+     "Moved the state capital to Miami"
+    ],
+    "key": "Voted, went to school, and held public office",
+    "hint": "Think about the new rights that came with Reconstruction.",
+    "sum": "Freed Floridians voted, went to school and held office for the first time.",
+    "src": "formerly enslaved people in Florida voted, went to school, and held public office"
+   }
+  ],
+  "notes": {
+   "lead": "Which sentence was hardest to finish? Why?",
+   "starter": "The hardest sentence was ..."
+  },
+  "evidence": {
+   "lead": "Name one Black leader during Reconstruction. Use a fact from the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "Why does keeping a right take courage? Explain.",
+   "starter": "Keeping a right takes courage because ..."
+  }
+ },
+ "kit": 2
 }

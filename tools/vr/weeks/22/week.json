@@ -46,57 +46,83 @@
   "note": "Florida's jobs come from its land, water and weather. Can you build all of Florida's big industries in one place, so I can see them?"
  },
  "opti": {
-  "brief": "She can't leave Canvas, so you build it. Put Florida's big industries around one hub. Then send her one photo.",
-  "desk": "No headset? Use my desk. Play the game, then write 2 sentences for your teacher."
+  "brief": "She can’t leave Canvas, so you build it. Show how Florida’s industries work in VR, then send her one photo.",
+  "desk": "No headset? Use my desk. Play the game and answer 3 questions. Then write for your teacher."
  },
  "vr": {
   "h3": "Build Florida at Work",
-  "look": "An <b>industry</b> is a big kind of business where many people do the same kind of work. This map has grassy <b>alcoves</b>, small open rooms around the middle. Put one industry in each alcove.",
+  "look": "An <b>industry</b> is a big kind of business. Your build shows how Florida’s geography grows its industries, and how its goods reach the world.",
   "groups": [
    {
-    "title": "One model for each industry",
+    "title": "Geography (3 pieces)",
     "models": [
      {
-      "name": "Ferris Wheel",
-      "word": "Ferris",
-      "icon": "🎡",
-      "alt": "A Ferris wheel",
-      "why": "Tourism"
+      "name": "Sun (Optima Domi)",
+      "word": "Sun",
+      "icon": "☀️",
+      "alt": "Sun (Optima Domi)",
+      "why": "Sunshine all year, so crops grow for many months"
      },
+     {
+      "name": "Conch Shell (Optima Domi)",
+      "word": "Conch Shell",
+      "icon": "🐚",
+      "alt": "Conch Shell (Optima Domi)",
+      "why": "A long coastline"
+     },
+     {
+      "name": "Relief Globe",
+      "word": "Globe",
+      "icon": "🌎",
+      "alt": "Relief Globe",
+      "why": "The world that Florida’s ports trade with"
+     }
+    ]
+   },
+   {
+    "title": "Industries (5 pieces)",
+    "models": [
      {
       "name": "Optima Domi Orange",
       "word": "Orange",
       "icon": "🍊",
-      "alt": "An orange",
-      "why": "Farming: citrus"
+      "alt": "Optima Domi Orange",
+      "why": "Citrus groves: agriculture",
+      "count": 2
+     },
+     {
+      "name": "Ferris Wheel",
+      "word": "Ferris Wheel",
+      "icon": "🎡",
+      "alt": "Ferris Wheel",
+      "why": "Theme parks and visitors: tourism, the number one industry"
      },
      {
       "name": "Fishing Net",
       "word": "Net",
       "icon": "🎣",
-      "alt": "A fishing net",
-      "why": "Fishing"
+      "alt": "Fishing Net",
+      "why": "Shrimp and stone crab boats: fishing"
      },
+     {
+      "name": "Artemis Rocket Small",
+      "word": "Artemis",
+      "icon": "🚀",
+      "alt": "Artemis Rocket Small",
+      "why": "Launches over the ocean: aerospace"
+     }
+    ]
+   },
+   {
+    "title": "Trade (2 pieces)",
+    "models": [
      {
       "name": "Crate",
       "word": "Crate",
       "icon": "📦",
-      "alt": "A wooden crate",
-      "why": "Ports and trade"
-     },
-     {
-      "name": "Artemis Rocket Small",
-      "word": "Rocket",
-      "icon": "🚀",
-      "alt": "A rocket",
-      "why": "Space"
-     },
-     {
-      "name": "Relief Globe",
-      "word": "Globe",
-      "icon": "🌍",
-      "alt": "A globe",
-      "why": "Middle: trade with the world"
+      "alt": "Crate",
+      "why": "Goods loaded at ports like Jacksonville, Tampa and Miami",
+      "count": 2
      }
     ]
    }
@@ -110,27 +136,27 @@
    {
     "where": "🥽 In VR",
     "title": "Go in",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Explorations</b> in <b>Filter environments</b>. Click <b>OptimaED Explorations Hub</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Explorations</b> in <b>Filter environments</b>. Click <b>OptimaED Explorations Hub</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Build the industries",
-    "html": "<p>Put the <b>globe</b> in the middle. Put one model in each alcove: the <b>Ferris wheel</b> for tourism, the <b>orange</b> for farming, the <b>net</b> for fishing, the <b>crate</b> for trade, the <b>rocket</b> for space.</p>"
+    "title": "Build Florida at work",
+    "html": "<p>Put the <b>sun</b> on one side. Next to it, put the 2 <b>oranges</b> and the <b>Ferris wheel</b>.</p><p>Put the <b>conch shell</b> on the other side. Next to it, put the <b>net</b> and the <b>rocket</b>.</p><p>Put the <b>globe</b> in the middle. Put the 2 <b>crates</b> between the industries and the globe.</p>"
    },
    {
     "title": "Take your photo and send it",
-    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Take photo</b>.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your photo, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new photo.</div>"
+    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Take photo</b>.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your photo, then <b>Use this file</b> and <b>Submit to Canvas</b>.</p><div class=\"vr-how\">🔁 Want to fix it? Take a new photo and send it again.</div>"
    },
    {
     "where": "✅ After",
     "title": "Check and leave",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment. Not there? See <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
-   "html": "Make the Ferris wheel the biggest. Tourism is Florida's number one industry."
+   "html": "Point the rocket away from everything else. Rockets launch east, over the ocean."
   },
-  "full": "One photo that shows all five industries and the globe in the middle."
+  "full": "One photo that shows all 10 models: the geography, the industries and the trade."
  },
  "studio": {
   "kicker": "Desk Day · no headset",
@@ -165,7 +191,7 @@
       "alt": "A rocket lifting off"
      },
      "right": "Rockets fly east over the ocean, away from people",
-     "ok": "Yes! That's why rockets launch from Florida's east coast."
+     "ok": "Yes! Over the ocean, a rocket is far from homes."
     },
     {
      "left": {
@@ -182,7 +208,7 @@
       "icon": "🍊",
       "alt": "An orange"
      },
-     "right": "A warm climate and a long growing season",
+     "right": "Rich soil and a warm sun for fruit trees",
      "ok": "Yes! Citrus needs warm weather."
     },
     {
@@ -200,7 +226,7 @@
       "icon": "🏖️",
       "alt": "A beach umbrella"
      },
-     "right": "Warm weather and beaches bring visitors",
+     "right": "Warm winters and sandy coasts draw visitors",
      "ok": "Yes! That's tourism."
     },
     {
@@ -215,15 +241,14 @@
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
-     "lead": "Biggest industry",
-     "starter": "Florida's number one industry is ..."
+     "lead": "Why does tourism grow here?",
+     "starter": "Tourism grows in Florida because ..."
     },
     {
-     "lead": "Why here?",
-     "starter": "It grows in Florida because ..."
+     "lead": "Which industry uses the coast?",
+     "starter": "One industry that uses the coast is ..."
     }
    ],
    "chips": [
@@ -237,6 +262,63 @@
     "trade"
    ]
   },
-  "full": "Your game is done, and your 2 sentences have 20 words or more."
- }
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w22a",
+    "q": "What has hurt Florida’s orange groves since the 1990s?",
+    "choices": [
+     "A tree disease and strong hurricanes",
+     "Snow every winter",
+     "Too many tourists in the groves",
+     "Rockets launching nearby"
+    ],
+    "key": "A tree disease and strong hurricanes",
+    "hint": "One is a sickness of the trees. One is a kind of storm.",
+    "sum": "Citrus greening, a tree disease, and strong hurricanes hurt the groves.",
+    "src": "a tree disease called citrus greening and strong hurricanes"
+   },
+   {
+    "id": "w22b",
+    "q": "What happens at a port like Jacksonville or Tampa?",
+    "choices": [
+     "Ships load and unload goods for trade",
+     "Rockets are built for NASA",
+     "Sugarcane and tomatoes are grown",
+     "Theme parks welcome visitors"
+    ],
+    "key": "Ships load and unload goods for trade",
+    "hint": "Ports connect Florida to other countries.",
+    "sum": "At a port, ships load and unload goods for trade.",
+    "src": "Ports (towns where ships load and unload)"
+   },
+   {
+    "id": "w22c",
+    "q": "Where in Florida is cattle ranching especially important?",
+    "choices": [
+     "Central Florida",
+     "The Florida Keys",
+     "Miami Beach",
+     "Cape Canaveral"
+    ],
+    "key": "Central Florida",
+    "hint": "Ranches need lots of open land in the middle of the state.",
+    "sum": "Cattle ranching is especially important in central Florida.",
+    "src": "Cattle ranching is also important, especially in central Florida."
+   }
+  ],
+  "notes": {
+   "lead": "Which match was hardest? Why?",
+   "starter": "The hardest match was ..."
+  },
+  "evidence": {
+   "lead": "How does Florida’s geography help one industry? Use a fact from the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "Which Florida industry would you like to work in someday? Why?",
+   "starter": "I would like to work in ... because ..."
+  }
+ },
+ "kit": 2
 }

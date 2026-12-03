@@ -46,15 +46,15 @@
   "note": "There are no photos of Florida's first pioneers. Cameras came later. Can you build a pioneer homestead so I can see one?"
  },
  "opti": {
-  "brief": "She can't leave Canvas, so you build it. Make a pioneer homestead in a forest. Then send her one photo.",
-  "desk": "No headset? Use my desk. Play the game, then write 2 sentences for your teacher."
+  "brief": "She can’t leave Canvas, so you build it. Make a pioneer homestead in a forest, then send her one photo.",
+  "desk": "No headset? Use my desk. Play the game and answer 3 questions. Then write for your teacher."
  },
  "vr": {
   "h3": "Build a Pioneer Homestead",
-  "look": "A <b>pioneer</b> was one of the first settlers in a new place. A <b>homestead</b> is a family's home and farm.",
+  "look": "A <b>pioneer</b> was one of the first settlers in a new place. A <b>homestead</b> is a family’s home and farm. Your build shows what a pioneer family needed to live.",
   "groups": [
    {
-    "title": "What a pioneer family needed",
+    "title": "What a pioneer family needed (9 pieces)",
     "models": [
      {
       "name": "Log Cabin - Wall",
@@ -111,27 +111,27 @@
    {
     "where": "🥽 In VR",
     "title": "Go in",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Tranquil</b> in <b>Filter environments</b>. Click <b>Tranquil Forest</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Tranquil</b> in <b>Filter environments</b>. Click <b>Tranquil Forest</b>, then <b>Begin Solo</b>.</p>"
    },
    {
     "title": "Build the homestead",
-    "html": "<p>Put the 4 <b>log walls</b> in a square, with the <b>door</b> in one wall. Plant the <b>corn</b> and the <b>potatoes</b> on one side of the cabin. Put the <b>pig</b> and the <b>barrel</b> on the other side.</p>"
+    "html": "<p>Put the 4 <b>log walls</b> in a square, with the <b>door</b> in one wall.</p><p>Plant the <b>corn</b> and the <b>potatoes</b> on one side of the cabin. Put the <b>pig</b> and the <b>barrel</b> on the other side.</p>"
    },
    {
     "title": "Take your photo and send it",
-    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Take photo</b>.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your photo, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new photo.</div>"
+    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Take photo</b>.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your photo, then <b>Use this file</b> and <b>Submit to Canvas</b>.</p><div class=\"vr-how\">🔁 Want to fix it? Take a new photo and send it again.</div>"
    },
    {
     "where": "✅ After",
     "title": "Check and leave",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment. Not there? See <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
    "html": "Build at the edge of the trees. Pioneers cleared their land by hand, one tree at a time."
   },
-  "full": "One photo that shows the cabin, the crops, the pig and the barrel."
+  "full": "One photo that shows all 9 models: the cabin, the crops, the pig and the barrel."
  },
  "studio": {
   "kicker": "Desk Day · no headset",
@@ -221,15 +221,14 @@
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
-     "lead": "What was hard?",
-     "starter": "One hard thing about pioneer life was ..."
+     "lead": "What did a pioneer kid do all day?",
+     "starter": "A pioneer kid had to ..."
     },
     {
-     "lead": "Whose land was it?",
-     "starter": "The land pioneers settled was already home to ..."
+     "lead": "What was one hardship?",
+     "starter": "One hardship was ..."
     }
    ],
    "chips": [
@@ -243,6 +242,63 @@
     "isolated"
    ]
   },
-  "full": "Your game is done, and your 2 sentences have 20 words or more."
- }
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w18a",
+    "q": "Where did most of Florida’s first American pioneers come from?",
+    "choices": [
+     "Georgia, Alabama, and the Carolinas",
+     "Spain and Cuba",
+     "New York and Boston",
+     "Seminole towns in central Florida"
+    ],
+    "key": "Georgia, Alabama, and the Carolinas",
+    "hint": "They came from nearby states to the north.",
+    "sum": "Most pioneers came from Georgia, Alabama and the Carolinas.",
+    "src": "Most came from Georgia, Alabama, and the Carolinas."
+   },
+   {
+    "id": "w18b",
+    "q": "How did most pioneer families get to Florida?",
+    "choices": [
+     "By wagon, on horseback, or by boat",
+     "By train on Flagler’s railroad",
+     "By car on the Dixie Highway",
+     "By ship from Spain"
+    ],
+    "key": "By wagon, on horseback, or by boat",
+    "hint": "There were almost no roads, and no trains yet.",
+    "sum": "Pioneer families traveled by wagon, on horseback or by boat.",
+    "src": "Families traveled by wagon, on horseback, or by boat."
+   },
+   {
+    "id": "w18c",
+    "q": "Why did some families build the kitchen as a separate building?",
+    "choices": [
+     "To keep cooking heat and fire away from the cabin",
+     "Because a law said kitchens had to be outside",
+     "To keep mosquitoes away from the food",
+     "To make a room for guests to sleep"
+    ],
+    "key": "To keep cooking heat and fire away from the cabin",
+    "hint": "Think about a hot Florida summer and a cooking fire.",
+    "sum": "Some kitchens stood apart to keep heat and fire away from the cabin.",
+    "src": "to keep the cooking heat and the danger of fire away from the cabin"
+   }
+  ],
+  "notes": {
+   "lead": "Which card was hardest to sort? Why?",
+   "starter": "The hardest card was ..."
+  },
+  "evidence": {
+   "lead": "Whose land were the pioneers settling? Use a fact from the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "Which pioneer chore would you pick to do? Why?",
+   "starter": "I would pick ... because ..."
+  }
+ },
+ "kit": 2
 }

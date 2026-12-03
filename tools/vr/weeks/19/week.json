@@ -46,13 +46,74 @@
   "note": "In 1845 Florida became a state. Its money came from big farms. Can you go look at farm country?"
  },
  "opti": {
-  "brief": "She can't leave Canvas, so you go. Scout farm country in VR and send her one short video.",
-  "desk": "No headset? Use my desk. Play the game, then write 2 sentences for your teacher."
+  "brief": "She can’t leave Canvas, so you build it. Make a plantation chain in VR, then send her one short video about it.",
+  "desk": "No headset? Use my desk. Play the game and answer 3 questions. Then write for your teacher."
  },
  "vr": {
-  "h3": "Scout Farm Country",
-  "look": "<b>Antebellum</b> means before the war. Florida's money came from big farms called <b>plantations</b>. This map is not Florida, but it has fields.",
-  "groups": [],
+  "h3": "Build the Plantation Chain",
+  "look": "An <b>economy</b> is the way people make money. Your chain shows who did the work and who got the money.",
+  "groups": [
+   {
+    "title": "Who did the work (3 pieces)",
+    "models": [
+     {
+      "name": "Log Cabin - Wall (with Door slot)",
+      "word": "Log Cabin",
+      "icon": "🛖",
+      "alt": "Log Cabin - Wall (with Door slot)",
+      "why": "The quarters, the cabins where enslaved people lived",
+      "count": 2
+     },
+     {
+      "name": "Williamsburg - Fireplace Grate",
+      "word": "Fireplace",
+      "icon": "🔥",
+      "alt": "Williamsburg - Fireplace Grate",
+      "why": "Each cabin had one fireplace for cooking and heat"
+     }
+    ]
+   },
+   {
+    "title": "The crop (3 pieces)",
+    "models": [
+     {
+      "name": "Flour Sack",
+      "word": "Flour Sack",
+      "icon": "🧺",
+      "alt": "Flour Sack",
+      "why": "Stands for cotton, picked by enslaved people with no pay",
+      "count": 3
+     }
+    ]
+   },
+   {
+    "title": "Where the money went (4 pieces)",
+    "models": [
+     {
+      "name": "Covered Wagon",
+      "word": "Covered Wagon",
+      "icon": "🛞",
+      "alt": "Covered Wagon",
+      "why": "Carries the cotton to a port"
+     },
+     {
+      "name": "Crate",
+      "word": "Crate",
+      "icon": "📦",
+      "alt": "Crate",
+      "why": "Cotton shipped away and sold",
+      "count": 2
+     },
+     {
+      "name": "Golden Goblet",
+      "word": "Goblet",
+      "icon": "🏆",
+      "alt": "Golden Goblet",
+      "why": "The planters’ wealth, built on forced labor"
+     }
+    ]
+   }
+  ],
   "place": [
    {
     "img": "kingsley",
@@ -62,40 +123,40 @@
    }
   ],
   "say": [
-   "This farm country has ___.",
-   "Before the war, Florida's big farms grew ___, and the work was done by ___."
+   "My chain starts with the cabins, because ___.",
+   "The goblet at the end shows that ___."
   ],
   "seconds": 30,
   "steps": [
    {
     "where": "🖥️ Before your headset",
     "title": "Get ready",
-    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+    "html": "@PLACE@<p>These are the models you will use. In VR, type the <b>gray word</b> in the <b>Models</b> search box to find each one.</p>@MODELS@<p>In your video, say these 2 sentences about your build:</p>@SAY@<p>Practice them before the timer ends.</p>@TIMER@"
    },
    {
     "where": "🥽 In VR",
     "title": "Go in",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Countryside</b> in <b>Filter environments</b>. Click <b>The Countryside</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Countryside</b> in <b>Filter environments</b>. Click <b>The Countryside</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Scout the farm",
-    "html": "<p>Move with the <b>thumbstick</b>. Look at the fields and the farm buildings. Stop where you can see a big field.</p>"
+    "title": "Build the chain",
+    "html": "<p>Build one chain in a field, from left to right. On the left, put the 2 <b>cabin walls</b> with the <b>fireplace</b> between them. Next, put the 3 <b>sacks</b>.</p><p>Then put the <b>wagon</b>, then the 2 <b>crates</b>. Put the <b>goblet</b> at the far right end.</p>"
    },
    {
     "title": "Record your video and send it",
-    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit the field in the tablet. Click <b>Record video</b>, say your 2 sentences, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
+    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet.</p><p>Click <b>Record video</b> and say your 2 sentences. Point at the models as you talk. Click it again to stop.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, then <b>Use this file</b> and <b>Submit to Canvas</b>.</p><div class=\"vr-how\">🔁 Want to fix it? Record a new video and send it again.</div>"
    },
    {
     "where": "✅ After",
     "title": "Check and leave",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment. Not there? See <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
-   "html": "Turn slowly while you record, so your teacher sees how big the fields are."
+   "html": "Leave a wide gap between the cabins and the goblet. The people who did the work never got the money."
   },
-  "full": "One video, 30 seconds or less, showing the place while you say both sentences."
+  "full": "One video of 30 seconds or less. It shows your whole chain (10 models) while you say both sentences."
  },
  "studio": {
   "kicker": "Desk Day · no headset",
@@ -115,11 +176,11 @@
    "done": "Four rounds done! Statehood came in 1845, but freedom did not come for everyone.",
    "rounds": [
     {
-     "q": "Three of these were Florida crops before the war. Which one is NOT?",
-     "group": "Florida crops",
+     "q": "Three of these were Florida’s main crops before the war. Which one was NOT?",
+     "group": "Main crops before the war",
      "odd": 3,
-     "why": "there were no cars yet.",
-     "ok": "Yes! Cars came much later.",
+     "why": "the lesson names cotton, sugar and tobacco. Oranges became big later.",
+     "ok": "Yes! Oranges grew big later.",
      "items": [
       {
        "name": "Cotton",
@@ -137,9 +198,9 @@
        "alt": "Tobacco leaves"
       },
       {
-       "name": "Cars",
-       "icon": "🚗",
-       "alt": "A car"
+       "name": "Oranges",
+       "icon": "🍊",
+       "alt": "An orange"
       }
      ]
     },
@@ -147,8 +208,8 @@
      "q": "Three of these are true about enslaved people in Florida. Which one is NOT?",
      "group": "Lives of enslaved people",
      "odd": 3,
-     "why": "the law gave them no pay and no rights.",
-     "ok": "Yes. They were never paid.",
+     "why": "the law gave them no rights.",
+     "ok": "Yes. The law gave them no rights.",
      "items": [
       {
        "name": "Worked from sunrise to sunset",
@@ -166,36 +227,36 @@
        "alt": "Music notes"
       },
       {
-       "name": "Got paid for their work",
-       "icon": "💵",
-       "alt": "Money"
+       "name": "Had rights under the law",
+       "icon": "⚖️",
+       "alt": "A scale"
       }
      ]
     },
     {
-     "q": "Three of these happened when Florida became a state. Which one is NOT?",
-     "group": "Statehood, 1845",
+     "q": "Three of these are true about Florida in 1845. Which one is NOT?",
+     "group": "Florida in 1845",
      "odd": 3,
-     "why": "only white men could vote.",
-     "ok": "Yes. Women and Black Floridians could not vote.",
+     "why": "women had no vote in 1845.",
+     "ok": "Yes. Women could not vote.",
      "items": [
       {
-       "name": "Florida became the 27th state",
+       "name": "Joined the United States",
        "icon": "⭐",
        "alt": "A star"
       },
       {
-       "name": "Florida came in as a slave state",
+       "name": "Came in as a slave state",
        "icon": "⛓️",
        "alt": "A chain"
       },
       {
-       "name": "Iowa was named a free state",
+       "name": "Was paired with Iowa",
        "icon": "🌽",
        "alt": "Corn"
       },
       {
-       "name": "Everyone could vote",
+       "name": "Let women vote",
        "icon": "🗳️",
        "alt": "A ballot box"
       }
@@ -233,15 +294,14 @@
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
      "lead": "How did Florida make money?",
      "starter": "Before the war, Florida made most of its money from ..."
     },
     {
-     "lead": "Whose work was it?",
-     "starter": "The people forced to do most of the work were ..."
+     "lead": "What did people argue about?",
+     "starter": "In the 1850s, people argued about ..."
     }
    ],
    "chips": [
@@ -255,6 +315,63 @@
     "1860"
    ]
   },
-  "full": "Your game is done, and your 2 sentences have 20 words or more."
- }
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w19a",
+    "q": "Where in Florida were most of the big plantations?",
+    "choices": [
+     "In north Florida, around Tallahassee",
+     "In the Everglades, near Miami",
+     "In the Florida Keys",
+     "Along the east coast, near Cape Canaveral"
+    ],
+    "key": "In north Florida, around Tallahassee",
+    "hint": "Think of Leon, Jefferson, Gadsden and Madison Counties.",
+    "sum": "Most big plantations were in north Florida, around Tallahassee.",
+    "src": "Plantations (very large farms) in north Florida, around Tallahassee"
+   },
+   {
+    "id": "w19b",
+    "q": "How did enslaved people resist?",
+    "choices": [
+     "Some worked slowly on purpose, and some ran away.",
+     "They voted against slavery.",
+     "They asked the courts for pay.",
+     "They moved to Iowa, a free state."
+    ],
+    "key": "Some worked slowly on purpose, and some ran away.",
+    "hint": "The law gave them no rights, so they could not vote or go to court.",
+    "sum": "Enslaved people resisted: some worked slowly on purpose, and some ran away.",
+    "src": "Some worked slowly on purpose. Some ran away."
+   },
+   {
+    "id": "w19c",
+    "q": "What did many people in the North want in the 1850s?",
+    "choices": [
+     "To stop slavery from spreading to new places in the West",
+     "To give Florida back to Spain",
+     "To buy every cotton farm in the South",
+     "To move the U.S. capital to Tallahassee"
+    ],
+    "key": "To stop slavery from spreading to new places in the West",
+    "hint": "The country argued more and more about slavery.",
+    "sum": "Many Northerners wanted to stop slavery from spreading west.",
+    "src": "Many people in the North wanted to stop slavery from spreading to new places in the West"
+   }
+  ],
+  "notes": {
+   "lead": "Which round was hardest? Why?",
+   "starter": "The hardest round was ..."
+  },
+  "evidence": {
+   "lead": "Who did the work on Florida’s plantations? Use a fact from the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "Why should historians study the lives of enslaved people? Explain.",
+   "starter": "Historians should study them because ..."
+  }
+ },
+ "kit": 2
 }

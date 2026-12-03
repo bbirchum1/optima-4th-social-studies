@@ -46,51 +46,83 @@
   "note": "The EXIT sign lights up for one answer: how to be smart with money. Can you build a budget I can see?"
  },
  "opti": {
-  "brief": "She can't leave Canvas, so you build it. Make a budget out of models in a bank. Then send her one photo.",
-  "desk": "No headset? Use my desk. Play the game, then write 2 sentences for your teacher."
+  "brief": "She can’t leave Canvas, so you build it. Make a budget with piles in VR, then send her one photo.",
+  "desk": "No headset? Use my desk. Play the game and answer 3 questions. Then write for your teacher."
  },
  "vr": {
   "h3": "Build a Budget",
-  "look": "A <b>budget</b> is a plan for your money. It splits your <b>income</b>, the money you earn, into saving, spending and giving. A smart budget also saves for an <b>emergency</b>, a surprise you didn't plan for.",
+  "look": "A <b>budget</b> is a plan for your money. Your build shows income at the top and the piles it is split into below.",
   "groups": [
    {
-    "title": "Your income and four piles",
+    "title": "Income (1 piece)",
     "models": [
      {
-      "name": "Dollar Sign",
-      "word": "Dollar",
-      "icon": "💲",
-      "alt": "A dollar symbol",
-      "why": "Income"
+      "name": "Twenty Dollar Bill (Optima Domi)",
+      "word": "Twenty Dollar",
+      "icon": "💵",
+      "alt": "Twenty Dollar Bill (Optima Domi)",
+      "why": "Income: money earned from a job or chores"
+     }
+    ]
+   },
+   {
+    "title": "The piles (7 pieces)",
+    "models": [
+     {
+      "name": "Large Glass Jar",
+      "word": "Glass Jar",
+      "icon": "🫙",
+      "alt": "Large Glass Jar",
+      "why": "Saving: money set aside for later"
      },
      {
-      "name": "Gold Coin",
-      "word": "Coin",
+      "name": "Optima Domi Twenty Five Cent",
+      "word": "Twenty Five Cent",
       "icon": "🪙",
-      "alt": "A coin",
-      "count": 3,
-      "why": "Save"
+      "alt": "Optima Domi Twenty Five Cent",
+      "why": "Coins saved in the jar",
+      "count": 2
      },
      {
       "name": "School Supplies: Soccer Ball",
-      "word": "Soccer",
+      "word": "Soccer Ball",
       "icon": "⚽",
-      "alt": "A soccer ball",
-      "why": "Spend"
+      "alt": "School Supplies: Soccer Ball",
+      "why": "Spending: a good you buy now"
      },
      {
       "name": "Fruit Basket",
-      "word": "Fruit",
+      "word": "Fruit Basket",
       "icon": "🧺",
-      "alt": "A fruit basket",
-      "why": "Give: food for a food pantry"
+      "alt": "Fruit Basket",
+      "why": "Giving: food for a food pantry"
      },
      {
       "name": "Wheel (OptimaED)",
       "word": "Wheel",
       "icon": "🛞",
-      "alt": "A wheel",
-      "why": "Emergency: a spare"
+      "alt": "Wheel (OptimaED)",
+      "why": "Risk: a spare for when a tire goes flat"
+     },
+     {
+      "name": "Bicycle",
+      "word": "Bicycle",
+      "icon": "🚲",
+      "alt": "Bicycle",
+      "why": "Credit: something bought now and paid for later"
+     }
+    ]
+   },
+   {
+    "title": "What credit costs (2 pieces)",
+    "models": [
+     {
+      "name": "Optima Domi One Cent",
+      "word": "One Cent",
+      "icon": "🪙",
+      "alt": "Optima Domi One Cent",
+      "why": "Interest: the extra you pay back on credit",
+      "count": 2
      }
     ]
    }
@@ -104,149 +136,205 @@
    {
     "where": "🥽 In VR",
     "title": "Go in",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Central</b> in <b>Filter environments</b>. Click <b>Central Bank</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Central</b> in <b>Filter environments</b>. Click <b>Central Bank</b>, then <b>Begin Solo</b>.</p>"
    },
    {
     "title": "Build the budget",
-    "html": "<p>Put the <b>dollar</b> model at the top. Below it, make four piles: 3 <b>coins</b> to save, the <b>ball</b> to spend, the <b>basket</b> to give, and the <b>wheel</b> for emergencies.</p>"
+    "html": "<p>Put the <b>twenty dollar bill</b> at the top. Below it, make 5 piles in a row.</p><p>Save: the <b>jar</b> and 2 <b>quarters</b>. Spend: the <b>ball</b>. Give: the <b>basket</b>.</p><p>Risk: the <b>wheel</b>. Credit: the <b>bicycle</b>, with the 2 <b>pennies</b> behind it.</p>"
    },
    {
     "title": "Take your photo and send it",
-    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Take photo</b>.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your photo, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new photo.</div>"
+    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Take photo</b>.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your photo, then <b>Use this file</b> and <b>Submit to Canvas</b>.</p><div class=\"vr-how\">🔁 Want to fix it? Take a new photo and send it again.</div>"
    },
    {
     "where": "✅ After",
     "title": "Check and leave",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment. Not there? See <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
-   "html": "Make the saving pile the biggest. Leave space between piles so each part is easy to see."
+   "html": "Put the credit pile farthest from the bill. You pay it back later, with interest."
   },
-  "full": "One photo that shows the income at the top and all four piles."
+  "full": "One photo that shows the income at the top and all 5 piles (10 models)."
  },
  "studio": {
   "kicker": "Desk Day · no headset",
-  "title": "Who Fixes It?",
-  "look": "Six problems start on your street. Some go to the <b>city</b>, some to the <b>county</b>, and some to the <b>state</b> in Tallahassee.",
-  "do": "Read the problem. Tap the government that handles it.",
+  "title": "Money Words Sort",
+  "look": "Each card is a money choice or event. Four boxes name four money ideas from our lesson.",
+  "do": "Tap a card, then tap its box. You can also drag the card.",
   "game": {
-   "type": "route",
+   "type": "sort",
    "cols": [
-    "Problem",
-    "Who fixes it"
+    "Box",
+    "Money idea"
    ],
    "labels": {
-    "round": "Problem",
-    "from": "starts here"
+    "step": "Tap a card, then tap its box."
    },
-   "miss": "Not that one. How many people does this problem touch?",
-   "done": "Six problems sent to the right place! Ask the right level, and problems get fixed faster.",
-   "places": [
+   "miss": "Not that box. Is it money you earn, money set aside, money borrowed, or a chance of loss?",
+   "done": "The tray is empty! Know the idea before you make the choice.",
+   "bins": [
     {
-     "key": "home",
-     "name": "Your street",
-     "icon": "🏠",
-     "x": 14,
-     "y": 36
+     "key": "inc",
+     "name": "Income",
+     "icon": "💵"
     },
     {
-     "key": "city",
-     "name": "City hall: mayor and city council",
-     "icon": "🏙️",
-     "x": 48,
-     "y": 12
+     "key": "sav",
+     "name": "Saving",
+     "icon": "🫙"
     },
     {
-     "key": "county",
-     "name": "County commission",
-     "icon": "🏛️",
-     "x": 50,
-     "y": 58
+     "key": "cre",
+     "name": "Credit",
+     "icon": "💳"
     },
     {
-     "key": "state",
-     "name": "The state, in Tallahassee",
-     "icon": "⭐",
-     "x": 86,
-     "y": 34
+     "key": "risk",
+     "name": "Risk",
+     "icon": "⚠️"
     }
    ],
-   "cargo": [
+   "cards": [
     {
-     "name": "A broken streetlight",
-     "what": "On your city street.",
-     "icon": "💡",
-     "from": "home",
-     "to": "city",
-     "ok": "Yes! Call city hall."
+     "name": "An allowance for chores",
+     "what": "Paid each week for helping at home",
+     "icon": "🧹",
+     "bin": "inc",
+     "ok": "Yes! Earned money is income."
     },
     {
-     "name": "Library hours",
-     "what": "Public libraries belong to the county.",
-     "icon": "📚",
-     "from": "home",
-     "to": "county",
-     "ok": "Yes! Counties run public libraries."
+     "name": "Wages from a job",
+     "what": "Pay for each hour of work",
+     "icon": "⏱️",
+     "bin": "inc",
+     "ok": "Yes! Wages are income."
     },
     {
-     "name": "What every 4th grader learns",
-     "what": "The same for all of Florida.",
-     "icon": "📝",
-     "from": "home",
-     "to": "state",
-     "ok": "Yes! The state sets the standards."
+     "name": "Coins in a jar for a new bike",
+     "what": "Set aside to buy later",
+     "icon": "🚲",
+     "bin": "sav",
+     "ok": "Yes! Setting money aside for later."
     },
     {
-     "name": "A flooded state road",
-     "what": "Like State Road 46 after Tropical Storm Fay.",
-     "icon": "🌊",
-     "from": "home",
-     "to": "state",
-     "ok": "Yes! The state fixes state highways."
+     "name": "A bank account for college",
+     "what": "Kept for many years",
+     "icon": "🏦",
+     "bin": "sav",
+     "ok": "Yes! That money waits for the future."
     },
     {
-     "name": "New playground equipment",
-     "what": "At your neighborhood city park.",
-     "icon": "🛝",
-     "from": "home",
-     "to": "city",
-     "ok": "Yes! City parks belong to the city."
+     "name": "Buy a game now, pay next month",
+     "what": "A card from a lender",
+     "icon": "🎮",
+     "bin": "cre",
+     "ok": "Yes! Buying now and paying later is credit."
     },
     {
-     "name": "A washed-out ditch on a county road",
-     "what": "Like the Leon County road after Fay.",
-     "icon": "🚧",
-     "from": "home",
-     "to": "county",
-     "ok": "Yes! Counties fix county roads."
+     "name": "An extra fee on borrowed money",
+     "what": "Called interest",
+     "icon": "➕",
+     "bin": "cre",
+     "ok": "Yes! Interest comes with credit."
+    },
+    {
+     "name": "Opening a lemonade stand",
+     "what": "It might make a profit, or lose money",
+     "icon": "🍋",
+     "bin": "risk",
+     "ok": "Yes! A business could lose money."
+    },
+    {
+     "name": "A storm that could damage a roof",
+     "what": "Nobody knows if it will hit",
+     "icon": "🌀",
+     "bin": "risk",
+     "ok": "Yes! A chance of loss is a risk."
     }
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
-     "lead": "A money plan",
-     "starter": "A smart budget saves money for ..."
+     "lead": "Saving or spending?",
+     "starter": "Before I spend money, I should think about ..."
     },
     {
-     "lead": "A good choice",
-     "starter": "Before I buy something big, I will ..."
+     "lead": "Credit",
+     "starter": "Credit can be risky because ..."
     }
    ],
    "chips": [
     "income",
-    "save",
-    "spend",
-    "give",
-    "emergency",
-    "budget",
+    "wages",
+    "saving",
+    "spending",
     "credit",
-    "interest"
+    "interest",
+    "risk",
+    "budget",
+    "trade-off"
    ]
   },
-  "full": "Your game is done, and your 2 sentences have 20 words or more."
- }
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w30a",
+    "q": "What is the difference between wages and a salary?",
+    "choices": [
+     "Wages are pay for each hour. A salary is a set amount for the year.",
+     "Wages are a set amount for the year. A salary is pay for each hour.",
+     "Wages are borrowed money. A salary is saved money.",
+     "There is no difference."
+    ],
+    "key": "Wages are pay for each hour. A salary is a set amount for the year.",
+    "hint": "One is counted by the hour. One is counted by the year.",
+    "sum": "Wages are paid by the hour. A salary is a set amount for the year.",
+    "src": "Some get a salary (a set amount for the whole year)"
+   },
+   {
+    "id": "w30b",
+    "q": "What is an opportunity cost?",
+    "choices": [
+     "The next-best thing you give up when you choose",
+     "The price on the tag",
+     "The extra fee a lender charges",
+     "Money you earn from a job"
+    ],
+    "key": "The next-best thing you give up when you choose",
+    "hint": "If you buy the game, what can’t you buy now?",
+    "sum": "An opportunity cost is the next-best thing you give up.",
+    "src": "The next-best thing you give up is called the opportunity cost"
+   },
+   {
+    "id": "w30c",
+    "q": "Which Florida entrepreneur chose land near Tampa for cigar factories?",
+    "choices": [
+     "Vicente Martinez Ybor",
+     "Henry Flagler",
+     "Abraham Lincoln Lewis",
+     "George Jenkins"
+    ],
+    "key": "Vicente Martinez Ybor",
+    "hint": "A neighborhood in Tampa still has his name.",
+    "sum": "Vicente Martinez Ybor built cigar factories near Tampa in 1885.",
+    "src": "chose land near Tampa for his cigar factories"
+   }
+  ],
+  "notes": {
+   "lead": "Which card was hardest to sort? Why?",
+   "starter": "The hardest card was ..."
+  },
+  "evidence": {
+   "lead": "Why can credit cost more than the price on the tag? Use a fact from the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "If you earned $20, how would you split it? Why?",
+   "starter": "I would ... because ..."
+  }
+ },
+ "kit": 2
 }

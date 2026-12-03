@@ -46,13 +46,74 @@
   "note": "The door with 13 still won't open, so I'm learning how citizens ask for help. Go look at a park and tell me how you'd get something fixed."
  },
  "opti": {
-  "brief": "She can't leave Canvas, so you go. Scout a playground in VR and send her one short video.",
-  "desk": "No headset? Use my desk. Play the game, then write 2 sentences for your teacher."
+  "brief": "She can’t leave Canvas, so you build it. Make a fix-it line at the playground, then send her one short video about it.",
+  "desk": "No headset? Use my desk. Play the game and answer 3 questions. Then write for your teacher."
  },
  "vr": {
-  "h3": "Scout the Playground",
-  "look": "A city park belongs to the whole town. If something there breaks, citizens can ask the <b>city council</b>, the group voters elect to make the city's rules.",
-  "groups": [],
+  "h3": "Build a Fix-It Line",
+  "look": "Citizens can solve problems with their government. Your build is a line: the problem, what citizens do, what government decides, and the fix.",
+  "groups": [
+   {
+    "title": "The problem (2 pieces)",
+    "models": [
+     {
+      "name": "Empty Barrel Lying",
+      "word": "Barrel",
+      "icon": "🛢️",
+      "alt": "Empty Barrel Lying",
+      "why": "Trash and broken things: someone sees a problem",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "title": "Citizens act (4 pieces)",
+    "models": [
+     {
+      "name": "School Supplies: Paper",
+      "word": "Paper",
+      "icon": "📄",
+      "alt": "School Supplies: Paper",
+      "why": "A petition that many people sign"
+     },
+     {
+      "name": "School Supplies: Pen",
+      "word": "Pen",
+      "icon": "🖊️",
+      "alt": "School Supplies: Pen",
+      "why": "Letters to leaders asking for a change"
+     },
+     {
+      "name": "Small Chair",
+      "word": "Small Chair",
+      "icon": "🪑",
+      "alt": "Small Chair",
+      "why": "Citizens taking seats at a city council meeting",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "title": "Government and the fix (3 pieces)",
+    "models": [
+     {
+      "name": "Large Table",
+      "word": "Large Table",
+      "icon": "🟫",
+      "alt": "Large Table",
+      "why": "The city council, where members vote"
+     },
+     {
+      "name": "Stone Planter 1x1m",
+      "word": "Stone Planter",
+      "icon": "🪴",
+      "alt": "Stone Planter 1x1m",
+      "why": "The fixed park, clean and green for everyone",
+      "count": 2
+     }
+    ]
+   }
+  ],
   "place": [
    {
     "img": "market",
@@ -62,45 +123,45 @@
    }
   ],
   "say": [
-   "At this playground I see ___.",
-   "If something here broke, I would ask the ___ for help by ___."
+   "In my line, citizens fixed the park by ___.",
+   "The table stands for ___, who decided."
   ],
   "seconds": 30,
   "steps": [
    {
     "where": "🖥️ Before your headset",
     "title": "Get ready",
-    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+    "html": "@PLACE@<p>These are the models you will use. In VR, type the <b>gray word</b> in the <b>Models</b> search box to find each one.</p>@MODELS@<p>In your video, say these 2 sentences about your build:</p>@SAY@<p>Practice them before the timer ends.</p>@TIMER@"
    },
    {
     "where": "🥽 In VR",
     "title": "Go in",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Playground</b> in <b>Filter environments</b>. Click <b>Playground</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Playground</b> in <b>Filter environments</b>. Click <b>Playground</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Scout the playground",
-    "html": "<p>Move with the <b>thumbstick</b>. Look at everything kids use here. Pick one thing that would need fixing if it broke.</p>"
+    "title": "Build the fix-it line",
+    "html": "<p>Make a line across the playground, in 4 parts. Part 1, the problem: the 2 tipped-over <b>barrels</b>.</p><p>Part 2, citizens act: the <b>paper</b>, the <b>pen</b> and 2 <b>chairs</b>. Part 3, government decides: the <b>table</b>.</p><p>Part 4, the fix: the 2 <b>planters</b>.</p>"
    },
    {
     "title": "Record your video and send it",
-    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit that thing in the tablet. Click <b>Record video</b>, say your 2 sentences, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
+    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet.</p><p>Click <b>Record video</b> and say your 2 sentences. Point at the models as you talk. Click it again to stop.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, then <b>Use this file</b> and <b>Submit to Canvas</b>.</p><div class=\"vr-how\">🔁 Want to fix it? Record a new video and send it again.</div>"
    },
    {
     "where": "✅ After",
     "title": "Check and leave",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment. Not there? See <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
-   "html": "Point the camera at that thing while you say your second sentence."
+   "html": "Face the chairs toward the table. Citizens speak, and the council listens."
   },
-  "full": "One video, 30 seconds or less, showing the place while you say both sentences."
+  "full": "One video of 30 seconds or less. It shows your whole line (9 models) while you say both sentences."
  },
  "studio": {
   "kicker": "Desk Day · no headset",
   "title": "Citizen Choices",
-  "look": "Four real Florida problems. Each one has three choices. One choice works with government to fix the problem.",
+  "look": "Four real Florida problems. Each one has four choices. One choice works with the right part of government.",
   "do": "Read the story. Tap the choice a good citizen would make.",
   "game": {
    "type": "dilemma",
@@ -112,7 +173,7 @@
     "round": "Problem",
     "meter": "Problems solved"
    },
-   "miss": "Think again. Does that choice help fix the problem?",
+   "miss": "Think again. Does that choice reach the right part of government?",
    "done": "The meter is full! See a problem, take action, and bring it to the right government.",
    "rounds": [
     {
@@ -121,16 +182,18 @@
      "scene": "Plastic straws and foam boxes keep ending up as litter.",
      "q": "What can citizens do?",
      "options": [
-      "Complain to friends and do nothing.",
-      "Ask the City Council to cut down on plastic straws.",
-      "Wait for someone else to notice."
+      "Ask the City Council for a straw rule.",
+      "Ask the governor to pick it up.",
+      "Write to Congress.",
+      "Clean up once, then stop."
      ],
-     "right": 1,
+     "right": 0,
      "ok": "Yes! In 2018 the council voted to cut down on straws and foam.",
      "miss": [
-      "Complaining alone fixes nothing.",
       "",
-      "Waiting doesn't fix it either."
+      "The governor leads the whole state. This is a city problem.",
+      "Congress is far away. The city can act on this.",
+      "That helps for a day, but the litter comes back."
      ]
     },
     {
@@ -139,16 +202,18 @@
      "scene": "Parents and teachers are worried about safety at school.",
      "q": "What can they do?",
      "options": [
-      "Post angry messages online.",
-      "Stay home and hope.",
-      "Go to a school board meeting and speak up."
+      "Ask the city council.",
+      "Speak up at a school board meeting.",
+      "Ask the Supreme Court.",
+      "Post online and wait."
      ],
-     "right": 2,
+     "right": 1,
      "ok": "Yes! The school board runs the county's public schools.",
      "miss": [
-      "That doesn't reach the people who decide.",
-      "Hoping is not action.",
-      ""
+      "The school board runs the schools, not the city council.",
+      "",
+      "Courts decide what laws mean. They don’t write safety plans.",
+      "A post may not reach the people who decide."
      ]
     },
     {
@@ -157,16 +222,18 @@
      "scene": "People want more parks and wild land.",
      "q": "What did voters do?",
      "options": [
-      "Voted yes on a small sales tax for parks.",
-      "Moved away.",
-      "Planted one tree and stopped."
+      "Ask the school board for parks.",
+      "Ask a judge for a park.",
+      "Vote yes on a small parks tax.",
+      "Plant flowers at home."
      ],
-     "right": 0,
+     "right": 2,
      "ok": "Yes! Voters said yes in 2008, 2016 and 2022.",
      "miss": [
+      "The school board runs schools, not parks.",
+      "Judges decide what laws mean. They don’t build parks.",
       "",
-      "That doesn't help the county.",
-      "Nice, but it doesn't make parks."
+      "Nice, but it does not make county parks."
      ]
     },
     {
@@ -175,30 +242,31 @@
      "scene": "Hurricanes damaged homes in 2004.",
      "q": "What did residents do?",
      "options": [
-      "Went to a town hall meeting and asked officials for help.",
-      "Kept it a secret.",
-      "Blamed their neighbors."
+      "Ask the school board for roofs.",
+      "Ask officials for help at a town hall.",
+      "Wait for storm season to end.",
+      "Fix houses without telling anyone."
      ],
-     "right": 0,
+     "right": 1,
      "ok": "Yes! They asked state and national officials for help.",
      "miss": [
+      "The school board runs schools, not storm help.",
       "",
-      "Officials can't help if they don't know.",
-      "Blame doesn't fix roofs."
+      "Waiting does not bring help.",
+      "Officials can only help if they know."
      ]
     }
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
-     "lead": "The problem",
-     "starter": "One problem in my community is ..."
+     "lead": "See a problem",
+     "starter": "One problem citizens might see is ..."
     },
     {
-     "lead": "Who can help?",
-     "starter": "I would bring it to ..."
+     "lead": "Take action",
+     "starter": "To fix it, citizens could ..."
     }
    ],
    "chips": [
@@ -212,6 +280,63 @@
     "common good"
    ]
   },
-  "full": "Your game is done, and your 2 sentences have 20 words or more."
- }
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w27a",
+    "q": "Who leads a Florida city?",
+    "choices": [
+     "A mayor and a city council",
+     "A county commission",
+     "The governor",
+     "The school board"
+    ],
+    "key": "A mayor and a city council",
+    "hint": "Cities and counties have different leaders.",
+    "sum": "A city is led by a mayor and a city council.",
+    "src": "Cities have a mayor (the leader of the city) and a city council"
+   },
+   {
+    "id": "w27b",
+    "q": "What is an advisory board?",
+    "choices": [
+     "Volunteers who give government leaders advice",
+     "The people who write state laws",
+     "The group that runs public schools",
+     "A court that hears cases"
+    ],
+    "key": "Volunteers who give government leaders advice",
+    "hint": "To advise means to give advice.",
+    "sum": "An advisory board is volunteers who give government leaders advice.",
+    "src": "volunteer groups that give government leaders advice"
+   },
+   {
+    "id": "w27c",
+    "q": "What is self-governance?",
+    "choices": [
+     "Citizens helping run their own communities",
+     "Letting the governor decide everything",
+     "Following only the rules you like",
+     "Living far away from any town"
+    ],
+    "key": "Citizens helping run their own communities",
+    "hint": "Self means you. Governance means running things.",
+    "sum": "Self-governance means citizens help run their own communities.",
+    "src": "When citizens help run their own communities this way"
+   }
+  ],
+  "notes": {
+   "lead": "Which problem was hardest to solve? Why?",
+   "starter": "The hardest problem was ..."
+  },
+  "evidence": {
+   "lead": "How did citizens in St. Petersburg get a change? Use a fact from the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "What problem near you would you bring to local government? Why?",
+   "starter": "I would bring ... because ..."
+  }
+ },
+ "kit": 2
 }

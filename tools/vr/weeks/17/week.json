@@ -43,16 +43,76 @@
   "img": "map1763",
   "alt": "An old map of Florida split into East Florida and West Florida",
   "cap": "East and West Florida, printed in London in 1763. Library of Congress.",
-  "note": "I'm stuck in Canvas, so I can't go anywhere. In 1763 Britain took Florida. What did a British town look like?"
+  "note": "I’m stuck in Canvas, so I can’t go anywhere. In 1763 Britain took Florida. Can you build what changed?"
  },
  "opti": {
-  "brief": "She can't leave Canvas, so you go. Scout a British town in VR and send her one short video.",
-  "desk": "No headset? Use my desk. Put each card on the timeline, then write 2 sentences."
+  "brief": "She can’t leave Canvas, so you build it. Make the 1763 hand-off in VR, then send her one short video about it.",
+  "desk": "No headset? Use my desk. Play the game and answer 3 questions. Then write for your teacher."
  },
  "vr": {
-  "h3": "Scout a British Colonial Town",
-  "look": "A <b>colony</b> is land ruled by a faraway country. Britain ruled this town, Williamsburg, Virginia. From 1763 to 1783, Britain ruled Florida too.",
-  "groups": [],
+  "h3": "Build the 1763 Hand-Off",
+  "look": "In 1763 Spain traded Florida to Britain. Your build is a line: Spain’s side, the hand-off, and Britain’s side.",
+  "groups": [
+   {
+    "title": "Spain’s side (2 pieces)",
+    "models": [
+     {
+      "name": "Desert Fortification - Tower 1",
+      "word": "Fortification",
+      "icon": "🏰",
+      "alt": "Desert Fortification - Tower 1",
+      "why": "Spain’s stone fort at St. Augustine"
+     },
+     {
+      "name": "Gold Crown (Optima Domi)",
+      "word": "Gold Crown",
+      "icon": "👑",
+      "alt": "Gold Crown (Optima Domi)",
+      "why": "Spain’s king, far away in Europe"
+     }
+    ]
+   },
+   {
+    "title": "The hand-off (3 pieces)",
+    "models": [
+     {
+      "name": "Olympic Sailboat",
+      "word": "Sailboat",
+      "icon": "⛵",
+      "alt": "Olympic Sailboat",
+      "why": "Ships that carried about 3,000 people to Cuba"
+     },
+     {
+      "name": "Leather Suit Case (Closed)",
+      "word": "Suit Case",
+      "icon": "🧳",
+      "alt": "Leather Suit Case (Closed)",
+      "why": "Spanish families and Fort Mose families packing to leave",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "title": "Britain’s side (3 pieces)",
+    "models": [
+     {
+      "name": "Rich Royal Crown (Optima Domi)",
+      "word": "Royal Crown",
+      "icon": "👑",
+      "alt": "Rich Royal Crown (Optima Domi)",
+      "why": "Britain’s king, the new ruler"
+     },
+     {
+      "name": "Williamsburg - Wooden Barrel",
+      "word": "Barrel",
+      "icon": "🛢️",
+      "alt": "Williamsburg - Wooden Barrel",
+      "why": "New settlers and British goods arriving",
+      "count": 2
+     }
+    ]
+   }
+  ],
   "place": [
    {
     "img": "mose",
@@ -62,46 +122,46 @@
    }
   ],
   "say": [
-   "This British colonial town has ___.",
-   "When Florida changed hands in 1763, ___ changed for the people."
+   "My line starts with Spain and ends with ___.",
+   "The suitcases in the middle stand for ___."
   ],
   "seconds": 30,
   "steps": [
    {
     "where": "🖥️ Before your headset",
     "title": "Get ready",
-    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+    "html": "@PLACE@<p>These are the models you will use. In VR, type the <b>gray word</b> in the <b>Models</b> search box to find each one.</p>@MODELS@<p>In your video, say these 2 sentences about your build:</p>@SAY@<p>Practice them before the timer ends.</p>@TIMER@"
    },
    {
     "where": "🥽 In VR",
     "title": "Go in",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Williamsburg</b> in <b>Filter environments</b>. Click <b>Colonial Williamsburg</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Williamsburg</b> in <b>Filter environments</b>. Click <b>Colonial Williamsburg</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Scout the town",
-    "html": "<p>Move with the <b>thumbstick</b>. Walk down the main street. Stop where you can see many houses.</p>"
+    "title": "Build the hand-off line",
+    "html": "<p>Make one long line on a street. At one end, put Spain’s side: the <b>fort tower</b> and the <b>gold crown</b>. In the middle, put the <b>sailboat</b> and the 2 <b>suitcases</b>.</p><p>At the other end, put Britain’s side: the <b>royal crown</b> and the 2 <b>barrels</b>.</p>"
    },
    {
     "title": "Record your video and send it",
-    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit the street in the tablet. Click <b>Record video</b>, say your 2 sentences, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
+    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet.</p><p>Click <b>Record video</b> and say your 2 sentences. Point at the models as you talk. Click it again to stop.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, then <b>Use this file</b> and <b>Submit to Canvas</b>.</p><div class=\"vr-how\">🔁 Want to fix it? Record a new video and send it again.</div>"
    },
    {
     "where": "✅ After",
     "title": "Check and leave",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment. Not there? See <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
-   "html": "Turn slowly while you record, so your teacher can see the whole street."
+   "html": "Turn the sailboat so it points away from the town. The ships sailed to Cuba."
   },
-  "full": "One video, 30 seconds or less, showing the place while you say both sentences."
+  "full": "One video of 30 seconds or less. It shows your whole line (8 models) while you say both sentences."
  },
  "studio": {
   "kicker": "Desk Day · no headset",
   "title": "Who ruled Florida?",
   "look": "A <b>timeline</b> shows events in order. Each part shows who ruled Florida then. Each card is an event from our lessons.",
-  "do": "Read the date. Tap where it fits, or drag the card there.",
+  "do": "Read the card and its clue. Tap the part of the timeline where it fits.",
   "game": {
    "type": "timeline",
    "cols": [
@@ -126,40 +186,40 @@
      "when": "United States, from 1821"
     }
    ],
-   "miss": "Not that part. Read the date on the card, then check the timeline again.",
+   "miss": "Not that part. Read the clue, then think about who ruled then.",
    "done": "Done! Florida changed hands three times. Each time, the rules changed for the people here.",
    "cards": [
     {
      "name": "Fort Mose begins",
      "what": "The first free Black town the law allowed.",
-     "clue": "1738",
+     "clue": "Before any British rulers came",
      "slot": "sp1",
      "img": "mose",
      "alt": "An old map with a small fort by a marsh",
-     "ok": "Yes! Spanish Florida set up Fort Mose in 1738."
+     "ok": "Yes! Fort Mose was a Spanish town."
     },
     {
      "name": "Florida is split in two",
      "what": "East Florida and West Florida.",
-     "clue": "1763",
+     "clue": "Right after the Seven Years’ War",
      "slot": "br",
      "img": "map1763",
      "alt": "An old map of East and West Florida",
-     "ok": "Yes! Britain split Florida in two in 1763."
+     "ok": "Yes! East and West Florida were British colonies."
     },
     {
      "name": "St. Augustine is built",
      "what": "Spain builds a town on the Atlantic coast.",
-     "clue": "1565",
+     "clue": "The oldest town, built long ago",
      "slot": "sp1",
      "icon": "🏰",
      "alt": "A stone fort",
-     "ok": "Yes! Spain built St. Augustine in 1565."
+     "ok": "Yes! Spain built St. Augustine."
     },
     {
      "name": "American settlers move in",
      "what": "They move into north Florida.",
-     "clue": "1783 to 1821",
+     "clue": "When Spain’s hold was weaker",
      "slot": "sp2",
      "icon": "🐎",
      "alt": "A horse",
@@ -168,7 +228,7 @@
     {
      "name": "Plantations grow",
      "what": "New settlers come, and slavery spreads.",
-     "clue": "1763 to 1783",
+     "clue": "Under the king in London",
      "slot": "br",
      "icon": "🌾",
      "alt": "Crops in a field",
@@ -177,7 +237,7 @@
     {
      "name": "Florida becomes a U.S. territory",
      "what": "The treaty takes effect.",
-     "clue": "1821",
+     "clue": "After the Adams-Onís Treaty",
      "slot": "us",
      "icon": "📜",
      "alt": "A rolled-up paper",
@@ -186,7 +246,6 @@
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
      "lead": "Who decided?",
@@ -208,6 +267,63 @@
     "new laws"
    ]
   },
-  "full": "Your game is done, and your 2 sentences have 20 words or more."
- }
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w17a",
+    "q": "After 1763, how did Britain split up Florida?",
+    "choices": [
+     "Into East Florida and West Florida",
+     "Into North Florida and South Florida",
+     "Into a Spanish half and a British half",
+     "Into many small counties"
+    ],
+    "key": "Into East Florida and West Florida",
+    "hint": "Look at the 1763 map. Its capitals were St. Augustine and Pensacola.",
+    "sum": "Britain split Florida into East Florida and West Florida.",
+    "src": "East Florida (capital: St. Augustine) and West Florida"
+   },
+   {
+    "id": "w17b",
+    "q": "Why did British settlers leave Florida after 1783?",
+    "choices": [
+     "Britain gave Florida back to Spain.",
+     "A hurricane wrecked St. Augustine.",
+     "The United States bought Florida.",
+     "They sailed to Cuba with the Spanish."
+    ],
+    "key": "Britain gave Florida back to Spain.",
+    "hint": "Think about the peace treaties that ended the American Revolution.",
+    "sum": "In 1783 Britain gave Florida back to Spain, so British settlers left.",
+    "src": "After the American Revolution, Britain gave Florida back to Spain"
+   },
+   {
+    "id": "w17c",
+    "q": "Who decided each time Florida changed hands?",
+    "choices": [
+     "Leaders far away, in treaties",
+     "The people of Florida, by voting",
+     "The Native peoples of Florida",
+     "The settlers in St. Augustine"
+    ],
+    "key": "Leaders far away, in treaties",
+    "hint": "A treaty is a written agreement between countries.",
+    "sum": "Each change was decided far away, in a treaty.",
+    "src": "Each change was decided far away, in a treaty"
+   }
+  ],
+  "notes": {
+   "lead": "Which card was hardest to place? Why?",
+   "starter": "The hardest card was ..."
+  },
+  "evidence": {
+   "lead": "What happened to the people of Fort Mose in 1763? Use a fact from the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "If you lived in St. Augustine in 1763, would you stay or sail to Cuba? Why?",
+   "starter": "I would ... because ..."
+  }
+ },
+ "kit": 2
 }

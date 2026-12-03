@@ -46,15 +46,15 @@
   "note": "In the 1920s people bought Florida land just to sell it again. Then it all crashed. Can you build that story on a beach?"
  },
  "opti": {
-  "brief": "She can't leave Canvas, so you build it. Show the boom and the bust on one beach. Then send her one photo.",
-  "desk": "No headset? Use my desk. Play the game, then write 2 sentences for your teacher."
+  "brief": "She can’t leave Canvas, so you build it. Make the 1920s boom and bust on a beach, then send her one photo.",
+  "desk": "No headset? Use my desk. Play the game and answer 3 questions. Then write for your teacher."
  },
  "vr": {
   "h3": "Build the Boom and the Bust",
   "look": "A <b>boom</b> is when prices go up fast. A <b>bust</b> is when they crash. Build each one on its own side of the beach.",
   "groups": [
    {
-    "title": "Boom side and bust side",
+    "title": "Boom side and bust side (8 pieces)",
     "models": [
      {
       "name": "Modern House",
@@ -92,7 +92,7 @@
       "word": "Crate",
       "icon": "📦",
       "alt": "A crate",
-      "why": "Bust: supplies stuck, 1925"
+      "why": "Bust: supplies stuck on the railroad"
      }
     ]
    }
@@ -106,7 +106,7 @@
    {
     "where": "🥽 In VR",
     "title": "Go in",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Deserted</b> in <b>Filter environments</b>. Click <b>Deserted Isles</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Deserted</b> in <b>Filter environments</b>. Click <b>Deserted Isles</b>, then <b>Begin Solo</b>.</p>"
    },
    {
     "title": "Build the boom and the bust",
@@ -114,19 +114,19 @@
    },
    {
     "title": "Take your photo and send it",
-    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Take photo</b>.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your photo, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new photo.</div>"
+    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Take photo</b>.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your photo, then <b>Use this file</b> and <b>Submit to Canvas</b>.</p><div class=\"vr-how\">🔁 Want to fix it? Take a new photo and send it again.</div>"
    },
    {
     "where": "✅ After",
     "title": "Check and leave",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment. Not there? See <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
    "html": "Leave empty sand in the middle. After 1926, many lots sat empty for years."
   },
-  "full": "One photo that shows the boom side and the bust side."
+  "full": "One photo that shows the boom side and the bust side (8 models)."
  },
  "studio": {
   "kicker": "Desk Day · no headset",
@@ -172,19 +172,19 @@
      "hint": "Lots are for sale. What did many buyers do next?"
     },
     {
-     "name": "A magazine warns that prices are too high (1925)",
+     "name": "A magazine warns that prices are too high",
      "icon": "📰",
-     "ok": "Yes! Forbes warned in January 1925.",
+     "ok": "Yes! Forbes warned.",
      "hint": "Prices kept going up. Who noticed?"
     },
     {
-     "name": "Prices stop going up and start to fall (1926)",
+     "name": "Prices stop going up and start to fall",
      "icon": "📉",
      "ok": "Yes! New buyers stopped coming.",
      "hint": "The warning came true. What happened to prices?"
     },
     {
-     "name": "A hurricane hits Miami (September 1926)",
+     "name": "A hurricane hits Miami",
      "icon": "🌀",
      "ok": "Yes. The storm ended the boom.",
      "hint": "The last thing was a storm."
@@ -192,15 +192,14 @@
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
-     "lead": "Why did it boom?",
-     "starter": "Prices went up because people ..."
+     "lead": "What made the boom?",
+     "starter": "The boom grew because ..."
     },
     {
-     "lead": "Why did it bust?",
-     "starter": "The boom ended when ..."
+     "lead": "What made the bust?",
+     "starter": "The bust came when ..."
     }
    ],
    "chips": [
@@ -214,6 +213,63 @@
     "prices"
    ]
   },
-  "full": "Your game is done, and your 2 sentences have 20 words or more."
- }
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w24a",
+    "q": "What was a binder?",
+    "choices": [
+     "A paper that held a lot after a small first payment",
+     "A loan from the state government",
+     "A map of the new roads to Miami",
+     "A train ticket to Florida"
+    ],
+    "key": "A paper that held a lot after a small first payment",
+    "hint": "Buyers paid about 10 percent first, then a big payment later.",
+    "sum": "A binder was the paper that held a lot after a small first payment.",
+    "src": "The paper that held the lot was called a binder"
+   },
+   {
+    "id": "w24b",
+    "q": "Why did Florida voters change the state constitution in 1924?",
+    "choices": [
+     "So the state could not charge an income tax",
+     "So women could vote",
+     "So the state could build more railroads",
+     "So land prices would go down"
+    ],
+    "key": "So the state could not charge an income tax",
+    "hint": "Leaders hoped this would bring rich people to Florida.",
+    "sum": "In 1924 voters made it so Florida could not charge an income tax.",
+    "src": "so the state could not charge an income tax"
+   },
+   {
+    "id": "w24c",
+    "q": "What happened to Miami’s population from 1920 to 1930?",
+    "choices": [
+     "It grew almost four times bigger.",
+     "It shrank by half.",
+     "It stayed about the same.",
+     "It grew ten times bigger."
+    ],
+    "key": "It grew almost four times bigger.",
+    "hint": "Miami had about 30,000 people in 1920 and about 110,000 in 1930.",
+    "sum": "Miami grew almost four times bigger from 1920 to 1930.",
+    "src": "almost four times as many"
+   }
+  ],
+  "notes": {
+   "lead": "Which step was hardest to put in order? Why?",
+   "starter": "The hardest step was ..."
+  },
+  "evidence": {
+   "lead": "What ended the boom? Use a fact from the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "Would you have bought a binder in 1925? Why or why not?",
+   "starter": "I would ... because ..."
+  }
+ },
+ "kit": 2
 }

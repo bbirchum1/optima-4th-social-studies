@@ -27,4 +27,32 @@ python3 tools/vr/file_week.py WW        # from the repo root: vr-WW.html (repo m
   17 timeline, 18 sort, 19 odd, 20 fill, 21 checks, 22 match, 23 clue, 24 order, 25 calendar, 26 memory, 27 dilemma, 28 panel, 29 wheel, 30 route, 31 reveal (branch only). Not used yet: trade, regionmap (regionmap is built for U.S. regions).
 - Reading load: measured the G3 way (Opti's bubbles left out, printed separately) so it compares with G3 (G3 weeks 464-507). Warn above 450, FAIL above 520.
 - Commit with explicit paths (`git commit -- <paths>`): another session may have files staged in this repo. Never `git add tools/vr` wholesale.
-- Built 24 Nov 2026 in one sweep: project doc claude/g4-ss-vr-sweep.md. Week 31 (light page) is on branch `vr-31-light`, not main.
+- Built 24 Nov 2026 in one sweep: project doc claude/g4-ss-vr-sweep.md. Week 31 (light page) first lived on branch `vr-31-light`; it is on main too, and is now v2 like the rest.
+
+## v2 (weeks 17 to 31) · built 3 Dec 2026 · "Builds are models" + real Desk Day work
+Ported from the G3 SS v2 kit (optima-3rd-social-studies commit 8dd43e4) with Grade 4 numbers. Every week has `"kit": 2`. There is no pilot left on v1;
+build_vr.py / check_vr.py / vr.js stay in the kit (read-only) for any future week without `"kit": 2`.
+
+```
+python3 build_vr2.py weeks/WW/week.json out/G4-SS-Week-WW-VR.html        # preview, everything inline
+python3 check_vr2.py weeks/WW/week.json out/G4-SS-Week-WW-VR.html        # must print 0 FAIL
+python3 build_vr2.py weeks/WW/week.json ../../vr-WW.html --repo            # live page (file_week.py does this per week)
+python3 -m http.server 8765 --bind 127.0.0.1                               # from the repo root; the playtest needs http (clipboard)
+node playtest_vr2.js http://127.0.0.1:8765/vr-WW.html 1150 out/pt          # also 420 and 375 (needs playwright)
+```
+- `engine/vr2.js`, `engine/vr2.css` → `assets/sparkle/vr/` (load after ff-base.css and vr.css).
+- **Builds are models, not labels** (Porter, 3 Dec 2026). Every Field File is a build that shows that day's lesson: 3 to 8 kinds of models,
+  24 pieces at most (warn above 20), text pieces 3 at most. Text pieces in this CSV: number and letter models, every math sign (Dollar Sign too),
+  Percent/Radical/Prime/Pi symbols, "(Math Symbol)", "Label - ...", every Whiteboard, and the virtue books used for their word. Not text: Relief Globe,
+  California Map, Map Piece landmarks, Folded Newspaper, monuments, dollar bills, the textbook. Every model has a `why`. Pattern A = build, ONE photo.
+  Pattern B = build in the map, ONE video (30 s or less) explaining it with 2 sentences. The "Done when" line names the model count.
+- **Desk Day v2** (no headset, about 15 minutes): the week's game, then the **Field Check** (3 questions, 4 choices, real Grade 4 mistakes, a miss comes
+  back in one Recheck round), then notes 8 words · 2 sentences 7 + 7 (capital + end mark) · evidence 10 · reflection 15. **Copy my page** stays locked
+  until all 6 parts are done; students paste it into Canvas (Start Assignment → Text Entry → Submit Assignment). No PDF.
+- Every Field Check question has `src`, a line copied from the Lesson A or B page; the checker fails if it is not on the page.
+- check_vr2.py also fails: reuse of a unit quiz item (`ss-4-assessment-uUU.html`, questions AND choices) or a lesson Quick Self-Check question,
+  choice or feedback line (3+ shared content words covering 60% of that item and half of the page string, so topic words alone don't count);
+  give-away cards (same word, date or month on both sides); fewer than 4 choices; the same game or build as last week; reading load 650+ words per path;
+  an average sentence over 14 words, any over 20, a paragraph over 3 sentences; British spelling; idioms; lines cut off at "Dr." or "U.S.";
+  any voice line or audio (G4 stays text only).
+- Labels ("👀 What am I looking at?", "Done when:", step headers) are not counted as sentences.

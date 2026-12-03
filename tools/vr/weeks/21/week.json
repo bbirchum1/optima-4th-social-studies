@@ -46,54 +46,108 @@
   "note": "I have to decide which event changed Florida the most. Can you go to a library, where historians check facts, and tell me your claim?"
  },
  "opti": {
-  "brief": "She can't leave Canvas, so you go. Visit a library in VR and record your claim in one short video.",
-  "desk": "No headset? Use my desk. Play the game, then write 2 sentences for your teacher."
+  "brief": "She can’t leave Canvas, so you build it. Make a claim stand in VR, then send her one short video about it.",
+  "desk": "No headset? Use my desk. Play the game and answer 3 questions. Then write for your teacher."
  },
  "vr": {
-  "h3": "Make a Claim in the Library",
-  "look": "A <b>claim</b> is one sentence that says what you think is true. <b>Evidence</b> is a fact you can check, like a date, a name or a number. Libraries keep records, so historians check facts there.",
-  "groups": [],
+  "h3": "Build a Claim Stand",
+  "look": "A <b>claim</b> is a statement you can back up with evidence. Your build is a stand: your claim on top, held up by evidence.",
+  "groups": [
+   {
+    "title": "The stand (4 pieces)",
+    "models": [
+     {
+      "name": "Olympic Podium",
+      "word": "Podium",
+      "icon": "🏅",
+      "alt": "Olympic Podium",
+      "why": "Your claim: the event that changed Florida the most"
+     },
+     {
+      "name": "Castle - Pillar 1",
+      "word": "Pillar",
+      "icon": "🏛️",
+      "alt": "Castle - Pillar 1",
+      "why": "Three pieces of evidence holding the claim up",
+      "count": 3
+     }
+    ]
+   },
+   {
+    "title": "The evidence (4 pieces)",
+    "models": [
+     {
+      "name": "Analog Clock",
+      "word": "Clock",
+      "icon": "🕰️",
+      "alt": "Analog Clock",
+      "why": "A date: when the event happened"
+     },
+     {
+      "name": "Quill Brown",
+      "word": "Quill",
+      "icon": "🪶",
+      "alt": "Quill Brown",
+      "why": "A name or a law from the record"
+     },
+     {
+      "name": "Folded Newspaper",
+      "word": "Newspaper",
+      "icon": "📰",
+      "alt": "Folded Newspaper",
+      "why": "A fact you can check in a source"
+     },
+     {
+      "name": "Antique Telescope",
+      "word": "Telescope",
+      "icon": "🔭",
+      "alt": "Antique Telescope",
+      "why": "Your reasoning: looking closely at how it all connects"
+     }
+    ]
+   }
+  ],
   "place": [],
   "say": [
-   "I think ___ changed Florida the most.",
-   "One fact that proves it is ___."
+   "My claim is that ___ changed Florida the most.",
+   "One piece of evidence holding it up is ___."
   ],
   "seconds": 30,
   "steps": [
    {
     "where": "🖥️ Before your headset",
     "title": "Get ready",
-    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+    "html": "<p>These are the models you will use. In VR, type the <b>gray word</b> in the <b>Models</b> search box to find each one.</p>@MODELS@<p>In your video, say these 2 sentences about your build:</p>@SAY@<p>Practice them before the timer ends.</p>@TIMER@"
    },
    {
     "where": "🥽 In VR",
     "title": "Go in",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Library</b> in <b>Filter environments</b>. Click <b>National Library</b>, then <b>Begin Solo</b>. Pick your event before you go in: territory (1821), statehood (1845), the Civil War (1861) or Reconstruction (1865).</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Library</b> in <b>Filter environments</b>. Click <b>National Library</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Scout the library",
-    "html": "<p>Move with the <b>thumbstick</b>. Look at the shelves and the tables. Stop where you can see rows of books.</p>"
+    "title": "Build the claim stand",
+    "html": "<p>Put the <b>podium</b> in an open spot. Put the 3 <b>pillars</b> in a row in front of it.</p><p>Put the <b>clock</b> on one pillar, the <b>quill</b> on the next, and the <b>newspaper</b> on the last one.</p><p>Put the <b>telescope</b> beside the podium, pointing at the pillars.</p>"
    },
    {
     "title": "Record your video and send it",
-    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit the shelves in the tablet. Click <b>Record video</b>, say your 2 sentences, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
+    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet.</p><p>Click <b>Record video</b> and say your 2 sentences. Point at the models as you talk. Click it again to stop.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, then <b>Use this file</b> and <b>Submit to Canvas</b>.</p><div class=\"vr-how\">🔁 Want to fix it? Record a new video and send it again.</div>"
    },
    {
     "where": "✅ After",
     "title": "Check and leave",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment. Not there? See <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
-   "html": "Stand in front of the shelves while you record, so your teacher sees where historians check facts."
+   "html": "Pick your event before you record. Choose the one you can explain best."
   },
-  "full": "One video, 30 seconds or less, showing the place while you say both sentences."
+  "full": "One video of 30 seconds or less. It shows your claim stand (8 models) while you say both sentences."
  },
  "studio": {
   "kicker": "Desk Day · no headset",
   "title": "Test the Claims",
-  "look": "Four claims about Florida. A strong claim passes 3 tests. It names an event and a date. Someone could disagree with it. It has a fact you can check.",
+  "look": "Four claims about Florida. A strong claim passes all 3 tests below. Check each claim.",
   "do": "Tap each test the claim passes. Then tap Check.",
   "game": {
    "type": "checks",
@@ -189,15 +243,14 @@
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
-     "lead": "My claim",
+     "lead": "Your claim",
      "starter": "The event that changed Florida the most was ..."
     },
     {
-     "lead": "My evidence",
-     "starter": "One fact that backs it up is ..."
+     "lead": "Your reason",
+     "starter": "It matters most because ..."
     }
    ],
    "chips": [
@@ -211,6 +264,63 @@
     "the Seminole Wars"
    ]
   },
-  "full": "Your game is done, and your 2 sentences have 20 words or more."
- }
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w21a",
+    "q": "Why is “Slavery was wrong” a judgment, not evidence?",
+    "choices": [
+     "It is true, but it is not a fact you can check in a record.",
+     "It is not true.",
+     "It has no date in it.",
+     "Historians are not allowed to judge."
+    ],
+    "key": "It is true, but it is not a fact you can check in a record.",
+    "hint": "Evidence is a fact you can check: a date, a name or a number.",
+    "sum": "A judgment can be true, but evidence is a fact you can check.",
+    "src": "it is not a fact you can check in a record"
+   },
+   {
+    "id": "w21b",
+    "q": "What should a good historian do if the evidence points another way?",
+    "choices": [
+     "Follow the evidence, even if the claim changes",
+     "Keep the first claim no matter what",
+     "Leave out the evidence that does not fit",
+     "Pick a bigger event instead"
+    ],
+    "key": "Follow the evidence, even if the claim changes",
+    "hint": "Opti says changing your mind can be honest.",
+    "sum": "A good historian follows the evidence, even if the claim changes.",
+    "src": "If the evidence points one way, a good historian follows it"
+   },
+   {
+    "id": "w21c",
+    "q": "Which event often makes the strongest claim?",
+    "choices": [
+     "The event that caused the most other changes",
+     "The event with the biggest battle",
+     "The event that happened first",
+     "The event with the most famous person"
+    ],
+    "key": "The event that caused the most other changes",
+    "hint": "Follow the arrows in the lesson diagram.",
+    "sum": "The event that caused the most other changes often makes the strongest claim.",
+    "src": "Which event caused the most other changes?"
+   }
+  ],
+  "notes": {
+   "lead": "Which claim was hardest to test? Why?",
+   "starter": "The hardest claim was ..."
+  },
+  "evidence": {
+   "lead": "Pick an event from 1821 to 1877. Give one fact about it from the lessons.",
+   "starter": "The lessons say ..."
+  },
+  "reflect": {
+   "lead": "Why should historians use evidence instead of feelings? Explain.",
+   "starter": "Historians use evidence because ..."
+  }
+ },
+ "kit": 2
 }

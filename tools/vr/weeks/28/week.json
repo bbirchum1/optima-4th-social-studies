@@ -46,50 +46,57 @@
   "note": "A card reader by the door with 13 only reads cards with proof on them. Can you build a virtue profile with real evidence?"
  },
  "opti": {
-  "brief": "She can't leave Canvas, so you build it. Show Mary McLeod Bethune's virtues and the evidence. Then send her one photo.",
-  "desk": "No headset? Use my desk. Play the game, then write 2 sentences for your teacher."
+  "brief": "She can’t leave Canvas, so you build it. Make a virtue profile with proof in VR, then send her one photo.",
+  "desk": "No headset? Use my desk. Play the game and answer 3 questions. Then write for your teacher."
  },
  "vr": {
   "h3": "Build a Virtue Profile",
-  "look": "A <b>virtue</b> is a strong, good character trait, like courage. <b>Evidence</b> is a real fact that proves it. Put the virtue books in the middle and the evidence around them.",
+  "look": "A <b>virtue profile</b> connects a leader’s actions to a virtue, with proof. Your build is Mary McLeod Bethune’s profile: three virtues, each with evidence.",
   "groups": [
    {
-    "title": "Two virtues and three pieces of evidence",
+    "title": "The virtues (4 pieces)",
     "models": [
+     {
+      "name": "Castle - Pillar 2",
+      "word": "Pillar",
+      "icon": "🏛️",
+      "alt": "Castle - Pillar 2",
+      "why": "Three virtues: courage, service and perseverance",
+      "count": 3
+     },
      {
       "name": "Book - Courage",
       "word": "Courage",
-      "icon": "📕",
-      "alt": "A book",
-      "why": "Virtue: courage"
-     },
+      "icon": "📘",
+      "alt": "Book - Courage",
+      "why": "The first virtue, courage (its word is the label)"
+     }
+    ]
+   },
+   {
+    "title": "The evidence (4 pieces)",
+    "models": [
      {
-      "name": "Book - Community",
-      "word": "Community",
-      "icon": "📗",
-      "alt": "A book",
-      "why": "Virtue: service to her community"
+      "name": "Optima Domi Ten Cent",
+      "word": "Ten Cent",
+      "icon": "🪙",
+      "alt": "Optima Domi Ten Cent",
+      "why": "Courage: she opened a school with only $1.50",
+      "count": 2
      },
      {
       "name": "Potato Bunch",
-      "word": "Potato",
-      "icon": "🍠",
-      "alt": "Potatoes",
-      "why": "She sold sweet potato pies"
-     },
-     {
-      "name": "Gold Coin",
-      "word": "Coin",
-      "icon": "🪙",
-      "alt": "A coin",
-      "why": "She started with $1.50"
+      "word": "Potato Bunch",
+      "icon": "🥔",
+      "alt": "Potato Bunch",
+      "why": "Service: she sold sweet potato pies to keep the school going"
      },
      {
       "name": "School Supplies: Textbook",
       "word": "Textbook",
-      "icon": "📘",
-      "alt": "A book",
-      "why": "Her school is still open"
+      "icon": "📕",
+      "alt": "School Supplies: Textbook",
+      "why": "Perseverance: her school is still open today"
      }
     ]
    }
@@ -103,32 +110,32 @@
    {
     "where": "🥽 In VR",
     "title": "Go in",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Classical</b> in <b>Filter environments</b>. Click <b>Classical Outdoor Classroom</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Classical</b> in <b>Filter environments</b>. Click <b>Classical Outdoor Classroom</b>, then <b>Begin Solo</b>.</p>"
    },
    {
     "title": "Build the profile",
-    "html": "<p>Put the <b>Courage</b> book and the <b>Community</b> book in the middle. Around them, put the <b>potatoes</b>, the <b>coin</b> and the <b>textbook</b>. Each one is a piece of evidence.</p>"
+    "html": "<p>Put the 3 <b>pillars</b> in a row. One pillar stands for each virtue: courage, service and perseverance.</p><p>Put the 2 <b>coins</b> on the first pillar, the <b>potatoes</b> on the second, and the <b>textbook</b> on the third.</p><p>Put the <b>Courage</b> book in front of the first pillar.</p>"
    },
    {
     "title": "Take your photo and send it",
-    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Take photo</b>.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your photo, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new photo.</div>"
+    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Take photo</b>.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your photo, then <b>Use this file</b> and <b>Submit to Canvas</b>.</p><div class=\"vr-how\">🔁 Want to fix it? Take a new photo and send it again.</div>"
    },
    {
     "where": "✅ After",
     "title": "Check and leave",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment. Not there? See <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
-   "html": "Put each piece of evidence closest to the virtue it proves best."
+   "html": "Stand back and point at each pillar. Can you say the proof for each virtue?"
   },
-  "full": "One photo that shows both books with the three pieces of evidence around them."
+  "full": "One photo that shows all 3 pillars with their evidence (8 models)."
  },
  "studio": {
   "kicker": "Desk Day · no headset",
   "title": "A Profile of Harry T. Moore",
-  "look": "A <b>virtue profile</b> has four parts: the leader, the virtue, the evidence, and an honest sentence. Each part has three choices.",
+  "look": "A <b>virtue profile</b> has four parts: the leader, the virtue, the evidence, and an honest sentence. Each part has four choices.",
   "do": "Tap a part. Pick the best choice for it.",
   "game": {
    "type": "panel",
@@ -145,44 +152,54 @@
     {
      "name": "Leader",
      "icon": "👤",
-     "q": "Who is this profile about?",
+     "q": "Which leader should you pick for your profile?",
      "choices": [
       {
-       "text": "Harry T. Moore, a teacher in Brevard County",
+       "text": "One real Florida leader from our unit",
        "good": true,
-       "why": "Yes! A real person with a real record."
+       "why": "Yes! One real person with a real record."
       },
       {
-       "text": "A made-up hero",
+       "text": "A whole group, like everyone at a meeting",
        "good": false,
-       "why": "A profile is about a real person."
+       "why": "Too big. A profile is about one person."
       },
       {
-       "text": "Everyone in Florida",
+       "text": "A hero from a story book",
        "good": false,
-       "why": "Too big. Pick one person."
+       "why": "A profile needs a real person and real evidence."
+      },
+      {
+       "text": "A leader you have not read about yet",
+       "good": false,
+       "why": "You need evidence first. Pick someone you studied."
       }
      ]
     },
     {
      "name": "Virtue",
      "icon": "⭐",
-     "q": "Which virtue did his actions show?",
+     "q": "Harry T. Moore lost his teaching job and kept working for voting rights. Which virtue does that show?",
      "choices": [
       {
-       "text": "Wealth",
+       "text": "Courtesy",
        "good": false,
-       "why": "Wealth is not a virtue."
+       "why": "Courtesy is about being polite. This was about not giving up."
       },
       {
-       "text": "Courage",
+       "text": "Perseverance",
        "good": true,
-       "why": "Yes! He kept working for voting rights even after he lost his job."
+       "why": "Yes! He kept going even when things went wrong."
       },
       {
-       "text": "Being popular",
+       "text": "Honesty",
        "good": false,
-       "why": "Being liked is not a virtue."
+       "why": "Honesty is telling the truth. This was about not giving up."
+      },
+      {
+       "text": "Self-governance",
+       "good": false,
+       "why": "Self-governance is making good choices on your own. Look again."
       }
      ]
     },
@@ -192,56 +209,65 @@
      "q": "Which one is real evidence?",
      "choices": [
       {
-       "text": "He was the nicest man ever.",
+       "text": "He was the bravest man in Florida.",
        "good": false,
-       "why": "That's an opinion, not a fact you can check."
+       "why": "That’s an opinion, not a fact you can check."
       },
       {
-       "text": "He probably liked dogs.",
+       "text": "Everyone in Brevard County liked him.",
        "good": false,
-       "why": "That's a guess. It's not in the record."
+       "why": "That’s not in the record. You can’t check it."
       },
       {
        "text": "He helped thousands of Black Floridians sign up to vote.",
        "good": true,
-       "why": "Yes! That's a fact you can check."
+       "why": "Yes! That’s a fact you can check."
+      },
+      {
+       "text": "He must have felt scared every day.",
+       "good": false,
+       "why": "That’s a guess about his feelings."
       }
      ]
     },
     {
      "name": "Honest",
      "icon": "🪞",
-     "q": "Which sentence is honest about leaders?",
+     "q": "Which sentence fits a virtue profile best?",
      "choices": [
       {
-       "text": "Leaders were not perfect, but the evidence shows one strong trait.",
+       "text": "He was not perfect, but the evidence shows one strong trait.",
        "good": true,
-       "why": "Yes! That's what a virtue profile says."
+       "why": "Yes! That’s what a virtue profile says."
       },
       {
-       "text": "He never made a mistake.",
+       "text": "He never made a single mistake.",
        "good": false,
-       "why": "Nobody is perfect. Don't claim it."
+       "why": "Nobody is perfect. A profile doesn’t claim it."
       },
       {
-       "text": "Only famous people have virtues.",
+       "text": "He was a good person.",
        "good": false,
-       "why": "Anyone can show a virtue."
+       "why": "It doesn’t say which trait, or give any proof."
+      },
+      {
+       "text": "His story proves every leader is a hero.",
+       "good": false,
+       "why": "One story can’t prove that about everyone."
       }
      ]
     }
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
      "lead": "The virtue",
-     "starter": "The virtue this leader showed was ..."
+     "starter": "The virtue I see in Harry T. Moore is ..."
     },
     {
-     "lead": "The evidence",
-     "starter": "I know because ..."
+     "lead": "The proof",
+     "starter": "The evidence is that he ..."
     }
    ],
    "chips": [
@@ -255,6 +281,63 @@
     "vote"
    ]
   },
-  "full": "Your game is done, and your 2 sentences have 20 words or more."
- }
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w28a",
+    "q": "Which virtue means you keep going even when things go wrong?",
+    "choices": [
+     "Perseverance",
+     "Courtesy",
+     "Honesty",
+     "Self-governance"
+    ],
+    "key": "Perseverance",
+    "hint": "Think about Bethune facing racism, poverty and doubt.",
+    "sum": "Perseverance means you keep going even when things go wrong.",
+    "src": "we mean they kept going even when things went wrong"
+   },
+   {
+    "id": "w28b",
+    "q": "Does a virtue profile say the leader was perfect?",
+    "choices": [
+     "No. It shows real evidence of one strong trait.",
+     "Yes. Leaders in a profile never made mistakes.",
+     "Yes, if the leader was famous.",
+     "No. It lists only the leader’s mistakes."
+    ],
+    "key": "No. It shows real evidence of one strong trait.",
+    "hint": "Bethune had money troubles and still kept going.",
+    "sum": "A virtue profile does not say a leader was perfect.",
+    "src": "A virtue profile does not say a leader was perfect."
+   },
+   {
+    "id": "w28c",
+    "q": "How did Mary McLeod Bethune raise money for her school?",
+    "choices": [
+     "She sold sweet potato pies.",
+     "She sold oranges from a grove.",
+     "She charged each girl $1.50.",
+     "The governor paid for it."
+    ],
+    "key": "She sold sweet potato pies.",
+    "hint": "She baked something to sell.",
+    "sum": "Bethune sold sweet potato pies to raise money.",
+    "src": "To raise money, she sold sweet potato pies."
+   }
+  ],
+  "notes": {
+   "lead": "Which part of the profile was hardest to pick? Why?",
+   "starter": "The hardest part was ..."
+  },
+  "evidence": {
+   "lead": "Pick a leader from this unit. Which virtue did they show? Give one fact.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "Which virtue do you want people to see in you? Why?",
+   "starter": "I want people to see ... because ..."
+  }
+ },
+ "kit": 2
 }

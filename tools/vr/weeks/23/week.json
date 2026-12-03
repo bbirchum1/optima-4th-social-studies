@@ -46,13 +46,67 @@
   "note": "One person's choices can change a whole state. Visit an old railroad town for me, then tell me about one person who changed Florida."
  },
  "opti": {
-  "brief": "She can't leave Canvas, so you go. Scout an old town in VR and send her one short video.",
-  "desk": "No headset? Use my desk. Play the game, then write 2 sentences for your teacher."
+  "brief": "She can’t leave Canvas, so you build it. Make a railroad of people in VR, then send her one short video about it.",
+  "desk": "No headset? Use my desk. Play the game and answer 3 questions. Then write for your teacher."
  },
  "vr": {
-  "h3": "Scout an Old Railroad Town",
-  "look": "This map is an old town in the American West, from the time when railroads were new. Florida towns grew the same way when Henry Flagler's and Henry Plant's railroads reached them.",
-  "groups": [],
+  "h3": "Build a Railroad of People",
+  "look": "One person can change a map. Your build is a railroad with stops. Each stop shows what one person’s work led to.",
+  "groups": [
+   {
+    "title": "The railroad (4 pieces)",
+    "models": [
+     {
+      "name": "Straight Train Track",
+      "word": "Train Track",
+      "icon": "🛤️",
+      "alt": "Straight Train Track",
+      "why": "Flagler’s railroad down the east coast to Key West",
+      "count": 3
+     },
+     {
+      "name": "Western Town Green Train",
+      "word": "Green Train",
+      "icon": "🚂",
+      "alt": "Western Town Green Train",
+      "why": "Trains that brought visitors and goods south"
+     }
+    ]
+   },
+   {
+    "title": "The stops (4 pieces)",
+    "models": [
+     {
+      "name": "Williamsburg - Canopy Bed",
+      "word": "Canopy Bed",
+      "icon": "🛏️",
+      "alt": "Williamsburg - Canopy Bed",
+      "why": "Henry Plant’s grand Tampa Bay Hotel"
+     },
+     {
+      "name": "Optima Domi Orange",
+      "word": "Orange",
+      "icon": "🍊",
+      "alt": "Optima Domi Orange",
+      "why": "Julia Tuttle’s Miami land, still warm after the freezes"
+     },
+     {
+      "name": "School Supplies: Textbook",
+      "word": "Textbook",
+      "icon": "📕",
+      "alt": "School Supplies: Textbook",
+      "why": "Mary McLeod Bethune’s school in Daytona"
+     },
+     {
+      "name": "Animated Alligator",
+      "word": "Alligator",
+      "icon": "🐊",
+      "alt": "Animated Alligator",
+      "why": "The Everglades, saved with help from Marjory Stoneman Douglas"
+     }
+    ]
+   }
+  ],
   "place": [
    {
     "img": "train",
@@ -62,40 +116,40 @@
    }
   ],
   "say": [
-   "This old town has ___.",
-   "One person who changed Florida is ___, because ___."
+   "My railroad stops show that ___ changed Florida.",
+   "The alligator at the end stands for ___."
   ],
   "seconds": 30,
   "steps": [
    {
     "where": "🖥️ Before your headset",
     "title": "Get ready",
-    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+    "html": "@PLACE@<p>These are the models you will use. In VR, type the <b>gray word</b> in the <b>Models</b> search box to find each one.</p>@MODELS@<p>In your video, say these 2 sentences about your build:</p>@SAY@<p>Practice them before the timer ends.</p>@TIMER@"
    },
    {
     "where": "🥽 In VR",
     "title": "Go in",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Western</b> in <b>Filter environments</b>. Click <b>Western Town</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Western</b> in <b>Filter environments</b>. Click <b>Western Town</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Scout the town",
-    "html": "<p>Move with the <b>thumbstick</b>. Walk along the main street. Stop where you can see the buildings up close.</p>"
+    "title": "Build the railroad",
+    "html": "<p>Lay the 3 <b>tracks</b> in a line down the street. Put the <b>train</b> on the tracks.</p><p>Along the tracks, make a stop for each person. Put the <b>bed</b> for Plant’s hotel and the <b>orange</b> for Tuttle’s Miami. Add the <b>textbook</b> for Bethune’s school.</p><p>Put the <b>alligator</b> past the end of the tracks, for the Everglades.</p>"
    },
    {
     "title": "Record your video and send it",
-    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit the street in the tablet. Click <b>Record video</b>, say your 2 sentences, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
+    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet.</p><p>Click <b>Record video</b> and say your 2 sentences. Point at the models as you talk. Click it again to stop.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, then <b>Use this file</b> and <b>Submit to Canvas</b>.</p><div class=\"vr-how\">🔁 Want to fix it? Record a new video and send it again.</div>"
    },
    {
     "where": "✅ After",
     "title": "Check and leave",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment. Not there? See <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
-   "html": "If you see train tracks, stand near them while you record."
+   "html": "Put the orange near the end of the tracks. Miami was one of the last big stops."
   },
-  "full": "One video, 30 seconds or less, showing the place while you say both sentences."
+  "full": "One video of 30 seconds or less. It shows your railroad and all its stops (8 models) while you say both sentences."
  },
  "studio": {
   "kicker": "Desk Day · no headset",
@@ -112,7 +166,7 @@
     "round": "Who am I?"
    },
    "miss": "Not this person. Read all the clues again.",
-   "done": "You named all six! Each one made a choice that changed Florida.",
+   "done": "You named all five! Each one made a choice that changed Florida.",
    "people": [
     {
      "name": "Henry Flagler",
@@ -133,10 +187,6 @@
     {
      "name": "Marjory Stoneman Douglas",
      "icon": "🐊"
-    },
-    {
-     "name": "Vicente Martinez Ybor",
-     "icon": "🏭"
     }
    ],
    "rounds": [
@@ -152,7 +202,7 @@
     {
      "answer": 3,
      "gave": "A school that became Bethune-Cookman University",
-     "ok": "Yes! Mary McLeod Bethune started her school in 1904.",
+     "ok": "Yes! She began with five girls and $1.50.",
      "clues": [
       "My parents had been enslaved.",
       "In 1904 I started a school with $1.50 and five girls."
@@ -161,19 +211,10 @@
     {
      "answer": 2,
      "gave": "Brought the railroad to Miami",
-     "ok": "Yes! Julia Tuttle is called the Mother of Miami.",
+     "ok": "Yes! The first train reached Miami in 1896.",
      "clues": [
       "I owned land along the Miami River.",
-      "After the freezes of 1894 and 1895, I offered Flagler free land."
-     ]
-    },
-    {
-     "answer": 5,
-     "gave": "Ybor City, the cigar capital of the world",
-     "ok": "Yes! Vicente Martinez Ybor built Ybor City in Tampa.",
-     "clues": [
-      "In 1885 I moved my cigar business to Tampa.",
-      "I built a company town for my workers."
+      "People call me the Mother of Miami."
      ]
     },
     {
@@ -188,24 +229,23 @@
     {
      "answer": 4,
      "gave": "Helped save the Everglades",
-     "ok": "Yes! Marjory Stoneman Douglas called it a River of Grass.",
+     "ok": "Yes! Marjory Stoneman Douglas spoke up for the Everglades.",
      "clues": [
-      "My 1947 book called the Everglades a River of Grass.",
+      "I started Friends of the Everglades when I was 79.",
       "I lived to be 108 and never stopped speaking up."
      ]
     }
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
      "lead": "Who changed Florida?",
-     "starter": "One person who changed Florida is ..."
+     "starter": "One person who changed Florida was ..."
     },
     {
      "lead": "What did they do?",
-     "starter": "They changed Florida when they ..."
+     "starter": "This person changed Florida when ..."
     }
    ],
    "chips": [
@@ -219,6 +259,63 @@
     "the Everglades"
    ]
   },
-  "full": "Your game is done, and your 2 sentences have 20 words or more."
- }
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w23a",
+    "q": "Why do historians question the orange blossom story about Julia Tuttle?",
+    "choices": [
+     "The evidence is not clear.",
+     "Oranges don’t grow there.",
+     "No train ever reached Miami.",
+     "Tuttle never lived in Florida."
+    ],
+    "key": "The evidence is not clear.",
+    "hint": "A good historian asks: where is the evidence?",
+    "sum": "Historians question the story because the evidence is not clear.",
+    "src": "It's a famous story, but historians still question it."
+   },
+   {
+    "id": "w23b",
+    "q": "When did Miami become a city?",
+    "choices": [
+     "1896, after the first train came",
+     "1845, at statehood",
+     "1912, when trains reached Key West",
+     "1926, after the hurricane"
+    ],
+    "key": "1896, after the first train came",
+    "hint": "The first passenger train reached Miami in April of that year.",
+    "sum": "Miami became a city in 1896, soon after the first train came.",
+    "src": "Miami became a city on July 28, 1896"
+   },
+   {
+    "id": "w23c",
+    "q": "How did Mary McLeod Bethune help the whole country, not just Florida?",
+    "choices": [
+     "She advised President Franklin Roosevelt on education.",
+     "She built the railroad to Key West.",
+     "She wrote a book about the Everglades.",
+     "She was elected governor of Florida."
+    ],
+    "key": "She advised President Franklin Roosevelt on education.",
+    "hint": "She became a national leader in Washington, D.C.",
+    "sum": "Bethune advised President Franklin Roosevelt on education and civil rights.",
+    "src": "She advised President Franklin Roosevelt on education and civil rights"
+   }
+  ],
+  "notes": {
+   "lead": "Which person was hardest to name? Why?",
+   "starter": "The hardest person was ..."
+  },
+  "evidence": {
+   "lead": "Pick one person. What did their work lead to? Use a fact from the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "Who do you think had the biggest impact on Florida? Why?",
+   "starter": "I think ... had the biggest impact because ..."
+  }
+ },
+ "kit": 2
 }

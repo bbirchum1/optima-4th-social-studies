@@ -46,50 +46,91 @@
   "note": "New name plates keep showing up on my wall. Can you build a hall with one object for each leader?"
  },
  "opti": {
-  "brief": "She can't leave Canvas, so you build it. Make a hall with one object for each of five leaders. Then send her one photo.",
-  "desk": "No headset? Use my desk. Play the game, then write 2 sentences for your teacher."
+  "brief": "She can’t leave Canvas, so you build it. Show what Florida’s leaders started and what it grew into, then send her one photo.",
+  "desk": "No headset? Use my desk. Play the game and answer 3 questions. Then write for your teacher."
  },
  "vr": {
-  "h3": "Build a Hall of Leaders",
-  "look": "A <b>gallery</b> is a big room for showing important things. Each object stands for what one leader did. No statues of people: the object tells the story.",
+  "h3": "Build What They Grew",
+  "look": "Each leader started with something small. Your build shows what it grew into. Put each start next to what it grew into.",
   "groups": [
    {
-    "title": "One object for each leader",
+    "title": "Mary McLeod Bethune (4 pieces)",
     "models": [
      {
-      "name": "School Supplies: Textbook",
-      "word": "Textbook",
-      "icon": "📘",
-      "alt": "A book",
-      "why": "Mary McLeod Bethune: her school"
+      "name": "Optima Domi Twenty Five Cent",
+      "word": "Twenty Five Cent",
+      "icon": "🪙",
+      "alt": "Optima Domi Twenty Five Cent",
+      "why": "Start: the $1.50 she opened her school with",
+      "count": 2
      },
+     {
+      "name": "Bench",
+      "word": "Bench",
+      "icon": "🪑",
+      "alt": "Bench",
+      "why": "Grew into: a school that became Bethune-Cookman University",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "title": "James Weldon Johnson (3 pieces)",
+    "models": [
      {
       "name": "Handheld Microphone",
       "word": "Microphone",
       "icon": "🎤",
-      "alt": "A microphone",
-      "why": "James Weldon Johnson: his song"
+      "alt": "Handheld Microphone",
+      "why": "Start: a song for 500 students in Jacksonville"
      },
      {
-      "name": "Western Town Green Train",
-      "word": "Train",
-      "icon": "🚂",
-      "alt": "A train",
-      "why": "A. Philip Randolph: train workers' union"
+      "name": "Williamsburg - Church Pew",
+      "word": "Church Pew",
+      "icon": "⛪",
+      "alt": "Williamsburg - Church Pew",
+      "why": "Grew into: churches and schools across the country singing it",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "title": "A. Philip Randolph (3 pieces)",
+    "models": [
+     {
+      "name": "Western Town Red Train Cart",
+      "word": "Train Cart",
+      "icon": "🚃",
+      "alt": "Western Town Red Train Cart",
+      "why": "Start: porters on overnight trains"
      },
+     {
+      "name": "One Dollar Bill (Optima Domi)",
+      "word": "One Dollar",
+      "icon": "💵",
+      "alt": "One Dollar Bill (Optima Domi)",
+      "why": "Grew into: fair pay their union won in 1937",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "title": "Josiah Walls (3 pieces)",
+    "models": [
      {
       "name": "Quill White",
       "word": "Quill",
       "icon": "🪶",
-      "alt": "A feather pen",
-      "why": "Josiah Walls: Congress"
+      "alt": "Quill White",
+      "why": "Start: a man born enslaved who went to Congress"
      },
      {
-      "name": "HTKAM - Literature Book",
-      "word": "Literature",
-      "icon": "📖",
-      "alt": "A storybook",
-      "why": "Zora Neale Hurston: her books"
+      "name": "Lumber 1",
+      "word": "Lumber",
+      "icon": "🪵",
+      "alt": "Lumber 1",
+      "why": "Grew into: roads, bridges and harbors he worked for",
+      "count": 2
      }
     ]
    }
@@ -103,27 +144,27 @@
    {
     "where": "🥽 In VR",
     "title": "Go in",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Gallery</b> in <b>Filter environments</b>. Click <b>Optima Gallery</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Gallery</b> in <b>Filter environments</b>. Click <b>Optima Gallery</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Build the hall",
-    "html": "<p>Put the 5 objects in a row along one wall, with space between them: the <b>textbook</b>, the <b>microphone</b>, the <b>train</b>, the <b>quill</b> and the <b>storybook</b>. Make them all the same size.</p>"
+    "title": "Build the 4 pairs",
+    "html": "<p>Make 4 pairs along one wall, with space between them. Each pair is a start, then what it grew into.</p><p>Bethune: 2 <b>quarters</b>, then 2 <b>benches</b>. Johnson: the <b>microphone</b>, then 2 <b>church pews</b>.</p><p>Randolph: the <b>train cart</b>, then 2 <b>dollar bills</b>. Walls: the <b>quill</b>, then 2 pieces of <b>lumber</b>.</p>"
    },
    {
     "title": "Take your photo and send it",
-    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Take photo</b>.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your photo, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new photo.</div>"
+    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet. Click <b>Take photo</b>.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your photo, then <b>Use this file</b> and <b>Submit to Canvas</b>.</p><div class=\"vr-how\">🔁 Want to fix it? Take a new photo and send it again.</div>"
    },
    {
     "where": "✅ After",
     "title": "Check and leave",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment. Not there? See <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your photo is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
-   "html": "Put them in time order, from Walls (1871) to Hurston's novel (1937)."
+   "html": "Make each start small and each result big. Small starts grew into big changes."
   },
-  "full": "One photo that shows all five objects in the hall."
+  "full": "One photo that shows all 4 pairs (13 models)."
  },
  "studio": {
   "kicker": "Desk Day · no headset",
@@ -199,7 +240,7 @@
       "cap": "Mary McLeod Bethune"
      },
      "b": "Started a school with five girls in 1904",
-     "ok": "Yes! It grew into Bethune-Cookman University."
+     "ok": "Yes! She raised money to keep it open."
     },
     {
      "a": {
@@ -207,8 +248,8 @@
       "alt": "Music notes",
       "cap": "James Weldon Johnson"
      },
-     "b": "Wrote the words to Lift Every Voice and Sing",
-     "ok": "Yes! 500 students in Jacksonville sang it first."
+     "b": "Wrote a song that became the Black National Anthem",
+     "ok": "Yes! He was a principal in Jacksonville."
     },
     {
      "a": {
@@ -225,8 +266,8 @@
       "alt": "A government building",
       "cap": "Josiah Walls"
      },
-     "b": "Florida's first Black member of Congress",
-     "ok": "Yes! He was elected in 1871."
+     "b": "Born enslaved, he went on to serve in Congress",
+     "ok": "Yes! He worked for schools, roads and harbors."
     },
     {
      "a": {
@@ -235,7 +276,7 @@
       "cap": "Zora Neale Hurston"
      },
      "b": "Wrote Their Eyes Were Watching God",
-     "ok": "Yes! She grew up in Eatonville."
+     "ok": "Yes! She collected folk stories from Black communities."
     },
     {
      "a": {
@@ -249,15 +290,14 @@
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
-     "lead": "A leader",
-     "starter": "One leader I would honor is ..."
+     "lead": "What do the leaders share?",
+     "starter": "All of these leaders ..."
     },
     {
-     "lead": "Why?",
-     "starter": "This leader served others by ..."
+     "lead": "Who served in a new way?",
+     "starter": "One leader who served in a new way was ..."
     }
    ],
    "chips": [
@@ -271,6 +311,63 @@
     "Congress"
    ]
   },
-  "full": "Your game is done, and your 2 sentences have 20 words or more."
- }
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w26a",
+    "q": "Who sang “Lift Every Voice and Sing” for the first time?",
+    "choices": [
+     "About 500 students at Stanton School",
+     "Members of the U.S. Congress",
+     "Porters on the overnight trains",
+     "Students at Bethune’s school in Daytona"
+    ],
+    "key": "About 500 students at Stanton School",
+    "hint": "It was sung in Jacksonville to honor Abraham Lincoln’s birthday.",
+    "sum": "About 500 students at Stanton School sang it first.",
+    "src": "About 500 students at Stanton School sang it for the first time"
+   },
+   {
+    "id": "w26b",
+    "q": "What is a labor union?",
+    "choices": [
+     "Workers who join together to ask for fair pay",
+     "A school that trains train workers",
+     "A group that writes the state’s laws",
+     "A company that owns the trains"
+    ],
+    "key": "Workers who join together to ask for fair pay",
+    "hint": "Think about the Brotherhood of Sleeping Car Porters.",
+    "sum": "A labor union is workers who join together to ask for fair pay and fair treatment.",
+    "src": "a group of workers who join together to ask for fair pay and fair treatment"
+   },
+   {
+    "id": "w26c",
+    "q": "What did Josiah Walls work for in Congress?",
+    "choices": [
+     "Schools, and roads, bridges, and harbors in Florida",
+     "A railroad all the way to Key West",
+     "Saving the Everglades",
+     "A new state capital in Miami"
+    ],
+    "key": "Schools, and roads, bridges, and harbors in Florida",
+    "hint": "Think about things that help a whole state grow.",
+    "sum": "Walls worked for schools, roads, bridges and harbors in Florida.",
+    "src": "Walls worked for schools, and for roads, bridges, and harbors in Florida"
+   }
+  ],
+  "notes": {
+   "lead": "Which pair was hardest to find? Why?",
+   "starter": "The hardest pair was ..."
+  },
+  "evidence": {
+   "lead": "Pick one leader. What did they do? Use a fact from the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "Which leader would you most like to meet? Why?",
+   "starter": "I would like to meet ... because ..."
+  }
+ },
+ "kit": 2
 }

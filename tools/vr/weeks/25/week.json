@@ -46,13 +46,67 @@
   "note": "Apollo 11 left for the moon from Florida. I've only seen the launch pad in pictures. Can you visit one?"
  },
  "opti": {
-  "brief": "She can't leave Canvas, so you go. Scout a rocket launch pad in VR and send her one short video.",
-  "desk": "No headset? Use my desk. Play the game, then write 2 sentences for your teacher."
+  "brief": "She can’t leave Canvas, so you build it. Make the Space Coast loop in VR, then send her one short video about it.",
+  "desk": "No headset? Use my desk. Play the game and answer 3 questions. Then write for your teacher."
  },
  "vr": {
-  "h3": "Scout the Launch Pad",
-  "look": "A <b>launch pad</b> is the spot a rocket blasts off from. A Saturn V rocket carried Apollo 11 to the moon in 1969. It launched from Kennedy Space Center, on Florida's east coast.",
-  "groups": [],
+  "h3": "Build the Space Coast Loop",
+  "look": "An <b>economy</b> is how people earn and spend money. Your build is a loop. Each part makes jobs for the next part.",
+  "groups": [
+   {
+    "title": "Space and building (3 pieces)",
+    "models": [
+     {
+      "name": "Artemis Rocket Small",
+      "word": "Artemis",
+      "icon": "🚀",
+      "alt": "Artemis Rocket Small",
+      "why": "Launches bring engineers and space jobs"
+     },
+     {
+      "name": "Hammer",
+      "word": "Hammer",
+      "icon": "🔨",
+      "alt": "Hammer",
+      "why": "Builders putting up houses and roads for new workers"
+     },
+     {
+      "name": "School Bus",
+      "word": "School Bus",
+      "icon": "🚌",
+      "alt": "School Bus",
+      "why": "New schools and teachers for workers’ families"
+     }
+    ]
+   },
+   {
+    "title": "Visitors and money (5 pieces)",
+    "models": [
+     {
+      "name": "Leather Suit Case (Open)",
+      "word": "Suit Case",
+      "icon": "🧳",
+      "alt": "Leather Suit Case (Open)",
+      "why": "Visitors who come to watch launches and visit theme parks"
+     },
+     {
+      "name": "Vintage Vending Machine",
+      "word": "Vending Machine",
+      "icon": "🏪",
+      "alt": "Vintage Vending Machine",
+      "why": "Motels, restaurants and stores serving everyone"
+     },
+     {
+      "name": "Gold Coin",
+      "word": "Coin",
+      "icon": "🪙",
+      "alt": "Gold Coin",
+      "why": "Money spent here, which pays more workers",
+      "count": 3
+     }
+    ]
+   }
+  ],
   "place": [
    {
     "img": "campers",
@@ -62,46 +116,46 @@
    }
   ],
   "say": [
-   "This launch pad has ___.",
-   "Rockets launch from Florida because ___."
+   "In my loop, the rocket brings ___.",
+   "The coins return to the rocket because ___."
   ],
   "seconds": 30,
   "steps": [
    {
     "where": "🖥️ Before your headset",
     "title": "Get ready",
-    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+    "html": "@PLACE@<p>These are the models you will use. In VR, type the <b>gray word</b> in the <b>Models</b> search box to find each one.</p>@MODELS@<p>In your video, say these 2 sentences about your build:</p>@SAY@<p>Practice them before the timer ends.</p>@TIMER@"
    },
    {
     "where": "🥽 In VR",
     "title": "Go in",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Saturn</b> in <b>Filter environments</b>. Click <b>Saturn V Launchpad</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Saturn</b> in <b>Filter environments</b>. Click <b>Saturn V Launchpad</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Scout the launch pad",
-    "html": "<p>Move with the <b>thumbstick</b>. Look up at the rocket and the tower. Stop where you can see the whole rocket.</p>"
+    "title": "Build the loop",
+    "html": "<p>Make a big circle on the ground near the launchpad.</p><p>Put the <b>rocket</b> first. Then go around the circle: the <b>hammer</b>, the <b>school bus</b>, the open <b>suitcase</b>, the <b>vending machine</b> and the 3 <b>coins</b>.</p><p>Put the last coin next to the rocket, so the loop closes.</p>"
    },
    {
     "title": "Record your video and send it",
-    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit the rocket in the tablet. Click <b>Record video</b>, say your 2 sentences, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
+    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet.</p><p>Click <b>Record video</b> and say your 2 sentences. Point at the models as you talk. Click it again to stop.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, then <b>Use this file</b> and <b>Submit to Canvas</b>.</p><div class=\"vr-how\">🔁 Want to fix it? Record a new video and send it again.</div>"
    },
    {
     "where": "✅ After",
     "title": "Check and leave",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment. Not there? See <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
-   "html": "Start recording far away, then walk closer, so your teacher sees how tall the rocket is."
+   "html": "Stand in the middle of your loop. Every part needs the one before it."
   },
-  "full": "One video, 30 seconds or less, showing the place while you say both sentences."
+  "full": "One video of 30 seconds or less. It shows your whole loop (8 models) while you say both sentences."
  },
  "studio": {
   "kicker": "Desk Day · no headset",
   "title": "Space and Tourism Calendar",
-  "look": "Five real dates from our lesson. Some are about <b>tourism</b>, people visiting Florida. Some are about space.",
-  "do": "Tap the month for each card. Then pick tourism or space.",
+  "look": "Five real events from our lesson. Some are about <b>tourism</b>, people visiting Florida. Some are about space.",
+  "do": "Use the clue to tap the month for each card. Then pick tourism or space.",
   "game": {
    "type": "calendar",
    "cols": [
@@ -110,7 +164,7 @@
    ],
    "labels": {
     "round": "Event",
-    "step1": "Tap its month.",
+    "step1": "Tap its month. Use the clue on the card.",
     "step2": "Is it tourism or space?"
    },
    "miss": "Not that one. Read the card again.",
@@ -144,7 +198,7 @@
    "cards": [
     {
      "name": "First rocket launch from Cape Canaveral",
-     "when": "July 24, 1950",
+     "when": "Summer, 1950",
      "icon": "🚀",
      "month": 7,
      "kind": "space",
@@ -154,7 +208,7 @@
     },
     {
      "name": "Walt Disney announces his Florida plan",
-     "when": "November 15, 1965",
+     "when": "Late fall, 1965",
      "icon": "🎤",
      "month": 11,
      "kind": "tour",
@@ -164,7 +218,7 @@
     },
     {
      "name": "Apollo 11 launches",
-     "when": "July 16, 1969",
+     "when": "Summer, 1969",
      "icon": "🌕",
      "month": 7,
      "kind": "space",
@@ -174,17 +228,17 @@
     },
     {
      "name": "Astronauts walk on the moon",
-     "when": "July 20, 1969",
+     "when": "Four days after Apollo 11 launched",
      "icon": "👣",
      "month": 7,
      "kind": "space",
      "honors": "Two Apollo 11 astronauts stepped out.",
-     "okMonth": "Yes! July, four days after launch.",
+     "okMonth": "Yes! July.",
      "ok": "Yes! Space."
     },
     {
-     "name": "Walt Disney World opens",
-     "when": "October 1, 1971",
+     "name": "A theme park opens near Orlando",
+     "when": "Early fall, 1971",
      "icon": "🏰",
      "month": 10,
      "kind": "tour",
@@ -195,15 +249,14 @@
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
-     "lead": "Tourism",
-     "starter": "Visitors come to Florida because ..."
+     "lead": "What brought visitors?",
+     "starter": "Visitors came to Florida because ..."
     },
     {
-     "lead": "Space",
-     "starter": "Rockets launch from Florida because ..."
+     "lead": "What brought workers?",
+     "starter": "Workers moved to the Space Coast because ..."
     }
    ],
    "chips": [
@@ -217,6 +270,63 @@
     "east over the ocean"
    ]
   },
-  "full": "Your game is done, and your 2 sentences have 20 words or more."
- }
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w25a",
+    "q": "What made hot Florida summers comfortable for visitors?",
+    "choices": [
+     "Air conditioning",
+     "The Dixie Highway",
+     "Cool breezes from the Gulf",
+     "New motels on the beach"
+    ],
+    "key": "Air conditioning",
+    "hint": "It is a machine that cools a room.",
+    "sum": "Air conditioning made hot Florida summers comfortable.",
+    "src": "air conditioning made hot Florida summers comfortable"
+   },
+   {
+    "id": "w25b",
+    "q": "About how much did Brevard County grow from 1950 to 1970?",
+    "choices": [
+     "Almost ten times bigger",
+     "Almost four times bigger",
+     "It stayed about the same",
+     "It got smaller"
+    ],
+    "key": "Almost ten times bigger",
+    "hint": "About 23,600 people in 1950. About 230,000 in 1970.",
+    "sum": "Brevard County grew almost ten times bigger from 1950 to 1970.",
+    "src": "almost ten times as many"
+   },
+   {
+    "id": "w25c",
+    "q": "Where was Mission Control, the team that guided Apollo 11?",
+    "choices": [
+     "Houston, Texas",
+     "Cape Canaveral, Florida",
+     "Orlando, Florida",
+     "Washington, D.C."
+    ],
+    "key": "Houston, Texas",
+    "hint": "The rockets launched from Florida, but the team was in another state.",
+    "sum": "Mission Control was in Houston, Texas, but the rockets launched from Florida.",
+    "src": "Mission Control in Houston, Texas"
+   }
+  ],
+  "notes": {
+   "lead": "Which card was hardest to put on the calendar? Why?",
+   "starter": "The hardest card was ..."
+  },
+  "evidence": {
+   "lead": "How did the space program bring jobs? Use a fact from the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "Would you rather work at a theme park or at the Space Center? Why?",
+   "starter": "I would rather work at ... because ..."
+  }
+ },
+ "kit": 2
 }

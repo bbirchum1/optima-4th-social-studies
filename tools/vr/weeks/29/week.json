@@ -4,10 +4,10 @@
  "lesson": "4.12.02",
  "lessonA": "4.12.01",
  "lessonTitle": "Branches and Functions of Florida Government",
- "title": "Inside a Court Building",
- "emoji": "⚖️",
+ "title": "Power from the People",
+ "emoji": "🏛️",
  "pattern": "B",
- "canvasName": "4.12.02 VR · Inside a Court Building",
+ "canvasName": "4.12.02 VR · Power from the People",
  "details": [
   "📅 Q4 · Unit 12 · Florida Government, Economy, and Financial Literacy",
   "📖 Week 29 · goes with Lesson 4.12.02",
@@ -24,7 +24,7 @@
  "stamp": "Desk Day · FILED",
  "hook": {
   "look": "A <b>field file</b> is a job card. It tells a historian where to go and what to bring back.",
-  "head": "Field File 29 · Inside a Court Building",
+  "head": "Field File 29 · Power from the People",
   "sub": "Florida History Team",
   "rows": [
    [
@@ -46,13 +46,60 @@
   "note": "The door with 13 has three locks. One says CHECK IT'S FAIR. Visit a court building and tell me what courts do."
  },
  "opti": {
-  "brief": "She can't leave Canvas, so you go. Scout a court building in VR and send her one short video.",
-  "desk": "No headset? Use my desk. Play the game, then write 2 sentences for your teacher."
+  "brief": "She can’t leave Canvas, so you build it. Show power from the people in VR, then send her one short video about it.",
+  "desk": "No headset? Use my desk. Play the game and answer 3 questions. Then write for your teacher."
  },
  "vr": {
-  "h3": "Scout a Court Building",
-  "look": "This map is the U.S. Supreme Court. Florida's Supreme Court, in Tallahassee, has 7 justices. Courts are the <b>judicial branch</b>: they decide what laws mean.",
-  "groups": [],
+  "h3": "Build Power from the People",
+  "look": "In Florida, power starts with the people. Voters choose leaders, and the constitution splits power into three branches.",
+  "groups": [
+   {
+    "title": "The people and the rules (4 pieces)",
+    "models": [
+     {
+      "name": "School Supplies: Pencil",
+      "word": "Pencil",
+      "icon": "✏️",
+      "alt": "School Supplies: Pencil",
+      "why": "Voters marking their ballots: power starts with the people",
+      "count": 3
+     },
+     {
+      "name": "Athenian Stone Tablet 1",
+      "word": "Stone Tablet",
+      "icon": "🪨",
+      "alt": "Athenian Stone Tablet 1",
+      "why": "Florida’s constitution, the written plan for the government"
+     }
+    ]
+   },
+   {
+    "title": "Three branches (3 pieces)",
+    "models": [
+     {
+      "name": "Quill Brown",
+      "word": "Quill",
+      "icon": "🪶",
+      "alt": "Quill Brown",
+      "why": "The Legislature writes and passes the laws"
+     },
+     {
+      "name": "School Supplies: Keys",
+      "word": "Keys",
+      "icon": "🔑",
+      "alt": "School Supplies: Keys",
+      "why": "The governor carries out the laws and runs state agencies"
+     },
+     {
+      "name": "Optima Domi Scale",
+      "word": "Scale",
+      "icon": "⚖️",
+      "alt": "Optima Domi Scale",
+      "why": "The courts decide what laws mean"
+     }
+    ]
+   }
+  ],
   "place": [
    {
     "img": "const1838",
@@ -62,45 +109,45 @@
    }
   ],
   "say": [
-   "This court building has ___.",
-   "The judicial branch's job is to ___."
+   "Power starts with ___, the voters.",
+   "The scale stands for ___, which decides what laws mean."
   ],
   "seconds": 30,
   "steps": [
    {
     "where": "🖥️ Before your headset",
     "title": "Get ready",
-    "html": "@PLACE@<p>In your video, you say these 2 sentences:</p>@SAY@<p>Practice now. Say both before the timer ends.</p>@TIMER@<p>In VR, this page is on the <b>Canvas</b> tab.</p>"
+    "html": "@PLACE@<p>These are the models you will use. In VR, type the <b>gray word</b> in the <b>Models</b> search box to find each one.</p>@MODELS@<p>In your video, say these 2 sentences about your build:</p>@SAY@<p>Practice them before the timer ends.</p>@TIMER@"
    },
    {
     "where": "🥽 In VR",
     "title": "Go in",
-    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Supreme</b> in <b>Filter environments</b>. Click <b>Supreme Court</b>, then <b>Begin Solo</b>.</p>"
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. See <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>.</p><p>Type <b>Supreme</b> in <b>Filter environments</b>. Click <b>Supreme Court</b>, then <b>Begin Solo</b>.</p>"
    },
    {
-    "title": "Scout the court",
-    "html": "<p>Move with the <b>thumbstick</b>. Look at the front of the building, the steps and the tall columns. Stop where you can see all of them.</p>"
+    "title": "Build the power line",
+    "html": "<p>Make a line on the steps outside the court. Start with the 3 <b>pencils</b>: the voters.</p><p>Next, put the stone <b>tablet</b>: the constitution. After it, put the three branches side by side: the <b>quill</b>, the <b>keys</b> and the <b>scale</b>.</p>"
    },
    {
     "title": "Record your video and send it",
-    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit the building in the tablet. Click <b>Record video</b>, say your 2 sentences, and click it again to stop.</p><p>On the <b>Canvas</b> tab, pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 To fix it, send a new video.</div>"
+    "html": "<p>Open your menu, click <b>Library</b>, then <b>Camera</b>. Fit your whole build in the tablet.</p><p>Click <b>Record video</b> and say your 2 sentences. Point at the models as you talk. Click it again to stop.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your video, then <b>Use this file</b> and <b>Submit to Canvas</b>.</p><div class=\"vr-how\">🔁 Want to fix it? Record a new video and send it again.</div>"
    },
    {
     "where": "✅ After",
     "title": "Check and leave",
-    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment. Not there? See <b>Having trouble in VR?</b></p>"
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check that your video is in the Canvas assignment.</p><p>Not there? Open <b>Having trouble in VR?</b></p>"
    }
   ],
   "extra": {
    "after": 3,
-   "html": "Turn slowly while you record, so your teacher sees how big the building is."
+   "html": "Leave the same space between the three branches. No branch has all the power."
   },
-  "full": "One video, 30 seconds or less, showing the place while you say both sentences."
+  "full": "One video of 30 seconds or less. It shows your whole power line (7 models) while you say both sentences."
  },
  "studio": {
   "kicker": "Desk Day · no headset",
   "title": "Spin the Branches",
-  "look": "A wheel with six parts of Florida's government. Each one asks a question.",
+  "look": "A wheel with six parts of Florida’s government. Each one asks a question about a real job.",
   "do": "Spin the wheel. Answer the question it lands on. Keep going until all six are done.",
   "game": {
    "type": "wheel",
@@ -112,93 +159,98 @@
     "round": "Spin",
     "spin": "Spin the wheel"
    },
-   "miss": "Not quite. Think about what that branch does.",
+   "miss": "Not quite. Think about which part of government does that job.",
    "done": "Six for six! Power is shared, so no one person has too much.",
    "slices": [
     {
-     "name": "Legislature",
-     "icon": "📜",
-     "q": "What does the Florida Legislature do?",
-     "options": [
-      "Makes the laws",
-      "Runs the courts",
-      "Picks the governor"
-     ],
-     "right": 0,
-     "ok": "Yes! The Legislature makes the laws."
-    },
-    {
-     "name": "Governor",
-     "icon": "🖋️",
-     "q": "What can the governor do with a bill?",
-     "options": [
-      "Change the constitution alone",
-      "Sign it or veto it",
-      "Nothing"
-     ],
-     "right": 1,
-     "ok": "Yes! Sign it, or veto it, which means reject it."
-    },
-    {
-     "name": "Courts",
-     "icon": "⚖️",
-     "q": "What do Florida's courts do?",
-     "options": [
-      "Make new laws",
-      "Collect taxes",
-      "Decide what laws mean"
-     ],
-     "right": 2,
-     "ok": "Yes! That's the judicial branch."
-    },
-    {
-     "name": "Two chambers",
+     "name": "Both chambers",
      "icon": "🏛️",
-     "q": "What are the two chambers of the Legislature?",
+     "q": "A bill passes the Florida Senate. What must happen before it goes to the governor?",
      "options": [
-      "The Senate and the House",
-      "The governor and the courts",
-      "Cities and counties"
+      "It must pass the House too.",
+      "The Supreme Court must sign it.",
+      "The county commission must vote.",
+      "Nothing. It goes straight to the governor."
      ],
      "right": 0,
-     "ok": "Yes! 40 senators and 120 representatives."
+     "ok": "Yes! A bill must pass both chambers."
     },
     {
      "name": "Override",
      "icon": "🔁",
-     "q": "How can a vetoed bill still become law?",
+     "q": "Two-thirds of both chambers pass a bill again after the governor said no. What is that called?",
      "options": [
-      "A judge signs it",
-      "Two-thirds of both chambers vote for it again",
-      "The governor forgets"
+      "An impeachment",
+      "An override",
+      "An amendment",
+      "A petition"
      ],
      "right": 1,
-     "ok": "Yes! That's an override."
+     "ok": "Yes! It becomes law anyway."
     },
     {
-     "name": "Sharing power",
-     "icon": "🔒",
-     "q": "Why split the work into three branches?",
+     "name": "Agencies",
+     "icon": "🗂️",
+     "q": "The Department of Education does the state’s everyday school work. Which branch runs it?",
      "options": [
-      "So laws get made faster",
-      "So there is one boss",
-      "So no one person or group gets too much control"
+      "The legislative branch",
+      "The judicial branch",
+      "The executive branch",
+      "The city council"
      ],
      "right": 2,
-     "ok": "Yes! That's separation of powers."
+     "ok": "Yes! The governor runs state agencies."
+    },
+    {
+     "name": "Breaks the rules",
+     "icon": "📜",
+     "q": "A court rules that a law breaks the Florida Constitution. What word means that?",
+     "options": [
+      "Unconstitutional",
+      "Vetoed",
+      "Overridden",
+      "Amended"
+     ],
+     "right": 0,
+     "ok": "Yes! The law is unconstitutional."
+    },
+    {
+     "name": "Justices",
+     "icon": "⚖️",
+     "q": "How many justices sit on the Florida Supreme Court?",
+     "options": [
+      "9",
+      "40",
+      "7",
+      "120"
+     ],
+     "right": 2,
+     "ok": "Yes! Florida’s Supreme Court has 7 justices."
+    },
+    {
+     "name": "Keep the job",
+     "icon": "🗳️",
+     "q": "Who decides if a Supreme Court justice keeps the job?",
+     "options": [
+      "The governor, every year",
+      "Voters, with a yes or no vote",
+      "The Senate, after a trial",
+      "The other justices"
+     ],
+     "right": 1,
+     "ok": "Yes! Voters decide, yes or no."
     }
    ]
   },
   "write": {
-   "min": 20,
    "frames": [
     {
-     "lead": "The three branches",
-     "starter": "The three branches are ..."
+     "lead": "Where power starts",
+     "starter": "In Florida, power starts with ..."
     },
     {
-     "lead": "Checks and balances",
-     "starter": "One way a branch can stop another is ..."
+     "lead": "Sharing power",
+     "starter": "Power is shared, so ..."
     }
    ],
    "chips": [
@@ -212,6 +264,63 @@
     "laws"
    ]
   },
-  "full": "Your game is done, and your 2 sentences have 20 words or more."
- }
+  "full": "6 green checks: the game, 3 questions, notes, 2 sentences, evidence and a reflection.",
+  "check": [
+   {
+    "id": "w29a",
+    "q": "How many senators are in the Florida Senate?",
+    "choices": [
+     "40",
+     "120",
+     "7",
+     "100"
+    ],
+    "key": "40",
+    "hint": "The House is bigger, with 120 members.",
+    "sum": "The Florida Senate has 40 senators.",
+    "src": "the Senate (with 40 senators)"
+   },
+   {
+    "id": "w29b",
+    "q": "What does it mean to impeach a governor?",
+    "choices": [
+     "To formally accuse the governor of breaking the law",
+     "To sign a bill into law",
+     "To vote the governor out on election day",
+     "To reject a bill"
+    ],
+    "key": "To formally accuse the governor of breaking the law",
+    "hint": "The House does this. Then the Senate holds the trial.",
+    "sum": "To impeach means to formally accuse a governor who breaks the law.",
+    "src": "which means formally accuse him or her"
+   },
+   {
+    "id": "w29c",
+    "q": "Name Florida’s capital city.",
+    "choices": [
+     "Tallahassee",
+     "Washington, D.C.",
+     "Miami",
+     "St. Augustine"
+    ],
+    "key": "Tallahassee",
+    "hint": "It is separate from the national government.",
+    "sum": "Florida’s three branches meet in Tallahassee.",
+    "src": "Florida has its own three branches in Tallahassee"
+   }
+  ],
+  "notes": {
+   "lead": "Which slice was hardest? Why?",
+   "starter": "The hardest slice was ..."
+  },
+  "evidence": {
+   "lead": "How can one branch check another? Use a fact from the lesson.",
+   "starter": "The lesson says ..."
+  },
+  "reflect": {
+   "lead": "Which branch would you want to work in? Why?",
+   "starter": "I would work in ... because ..."
+  }
+ },
+ "kit": 2
 }
