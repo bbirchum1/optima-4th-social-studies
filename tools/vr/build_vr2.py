@@ -212,6 +212,9 @@ def build(week_path, out_path, repo=False):
             % (wk, wk, E(W['lesson']), E(W['title']), css, header, top, hook, opti(W['opti']['brief'], 'brief'), video, paths,
                vr + studio, credits_html, json.dumps(cfg, ensure_ascii=False).replace('</', '<\\/'), js))
     os.makedirs(os.path.dirname(os.path.abspath(out_path)), exist_ok=True)
+    # Whole-lesson read-aloud player (Course Kit rule): first thing inside the page wrap.
+    _ra = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'engine', 'read-aloud.html')
+    page = page.replace('<body><div class="page-wrap">', '<body><div class="page-wrap">' + open(_ra, encoding='utf-8').read(), 1)
     open(out_path, 'w', encoding='utf-8').write(page)
     missing = [k for k in used if k not in credits]
     print('built', out_path, '%.1f MB' % (len(page) / 1e6), 'missing credits:', missing)

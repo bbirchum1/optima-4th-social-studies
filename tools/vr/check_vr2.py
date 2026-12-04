@@ -367,7 +367,7 @@ if len(sys.argv) > 2:
     for k in ('vr-donewhen', 'vr-today', 'vr-turnin', 'vr-donewhen2'):
         if 'id="%s"' % k not in s: F('missing %s line' % k)
     s2 = re.sub(r'(?s)<details class="vr-help".*?</details>', '', s)
-    s2 = re.sub(r'(?s)<style.*?</style>|<script.*?</script>|<footer.*?</footer>|<textarea.*?</textarea>|<span class="vr-word">.*?</span>|<div class="vr-video".*?</video></div></div>|<div class="wl-details".*?</div>', '', s2)
+    s2 = re.sub(r'(?s)<div id="optima-read-aloud">.*?<!-- END OPTIMA READ-ALOUD PLAYER -->|<style.*?</style>|<script.*?</script>|<footer.*?</footer>|<textarea.*?</textarea>|<span class="vr-word">.*?</span>|<div class="vr-video".*?</video></div></div>|<div class="wl-details".*?</div>', '', s2)
     bubbles = re.findall(r'(?s)<div class="bub">(.*?)</div>', s2)
     s3 = re.sub(r'(?s)<div class="bub">.*?</div>|<div class="vr-badge".*?</div></div>', '', s2)
     if 'id="vr-pdf"' in s3: F('no PDF button in v2 (turn-in is Copy + Text Entry)')
