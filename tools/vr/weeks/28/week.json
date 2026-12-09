@@ -89,14 +89,14 @@
       "word": "Potato Bunch",
       "icon": "🥔",
       "alt": "Potato Bunch",
-      "why": "Service: she sold sweet potato pies to keep the school going"
+      "why": "Perseverance: she sold sweet potato pies to keep the school going"
      },
      {
       "name": "School Supplies: Textbook",
       "word": "Textbook",
       "icon": "📕",
       "alt": "School Supplies: Textbook",
-      "why": "Perseverance: her school is still open today"
+      "why": "Service: she spent her life teaching students, and her school is still open today"
      }
     ]
    }
@@ -114,7 +114,7 @@
    },
    {
     "title": "Build the profile",
-    "html": "<p>Put the 3 <b>pillars</b> in a row. One pillar stands for each virtue: courage, service and perseverance.</p><p>Put the 2 <b>coins</b> on the first pillar, the <b>potatoes</b> on the second, and the <b>textbook</b> on the third.</p><p>Put the <b>Courage</b> book in front of the first pillar.</p>"
+    "html": "<p>Put the 3 <b>pillars</b> in a row. One pillar stands for each virtue: courage, service and perseverance.</p><p>Put the 2 <b>coins</b> on the first pillar, the <b>textbook</b> on the second, and the <b>potatoes</b> on the third.</p><p>Put the <b>Courage</b> book in front of the first pillar.</p>"
    },
    {
     "title": "Take your photo and send it",
